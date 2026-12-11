@@ -1,0 +1,11 @@
+---
+description: Source-locked UI/UX design rules — use for any website, app, slide, dashboard or wireframe work
+globs: **
+alwaysApply: false
+---
+
+When creating, building, reviewing or improving any visual artifact, read `SKILL.md` in this
+skill folder in full. Apply only verbatim statements from `references/`; no outside design
+advice, invented values or paraphrasing. Run the mandatory plan, category-by-category
+implementation, verification and completion checklist, and verify quotes with the included
+Python tools.

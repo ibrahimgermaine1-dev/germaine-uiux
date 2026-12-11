@@ -1,0 +1,2494 @@
+# Spoken narration — every distinct line, verbatim
+
+Text only. No timestamps, no source identifiers, no correction.
+
+- This button feels good.
+- That's not an accident.
+- It's design.
+- The details you feel but never see.
+- A pulse, a slide, a snap.
+- These tiny moments make or break your app.
+- Secret 1.
+- Easy.
+- Why cheap apps feel off.
+- Linear is robotic.
+- Ease out feels alive.
+- Secret number 2.
+- Feedback.
+- Silence equals anxiety.
+- When you tap a button, you need to know it worked.
+- Secret 3.
+- Anticipation.
+- Disney knew this in 1937.
+- A squash before the bounce.
+- Now watch them work together.
+- Without them, an app feels dead.
+- With them, it breathes.
+- Follow for more UI secrets.
+- Same loading time.
+- Different feeling.
+- Here's how apps trick your brain.
+- Three tricks that make apps feel lightning fast.
+- Skeleton screens.
+- Optimistic UI.
+- And progress bar illusions.
+- Let's break them down.
+- Trick one.
+- Instead of showing nothing, show the layout.
+- The shimmer animation makes your brain think
+- content is coming.
+- You perceive the weight as shorter.
+- Trick two.
+- When you tap a button, don't wait for the server.
+- Show success immediately.
+- Your brain registers the instant feedback as speed.
+- Trick three.
+- Progress bar psychology.
+- Start fast, slow down at the end.
+- Even though it takes the same time,
+- your brain remembers the quick start.
+- It feels faster.
+- Now watch all three work together.
+- Skeleton preview.
+- Instant UI updates.
+- Psychological progress.
+- Perception is reality.
+- Make it feel fast.
+- Want more UX tricks?
+- Follow for daily tips.
+- This algorithm finds the shortest path in 0.3 seconds.
+- But how does it actually work? Let's break it down.
+- BFS explores every direction equally, layer by layer, like a wave.
+- It always finds the shortest path. Now watch A star, it estimates distance to the goal,
+- much fewer cells explored, same shortest path, way faster.
+- Here's why. BFS checks everywhere. A star is guided.
+- Let's race them side by side. Same maze, same start,
+- same goal, that's the power of heuristics. A star wins, same path, fewer steps.
+- How Shazam identifies any song in 3 seconds? Here's how.
+- Your phone records a few seconds of music, but sound is just vibrations.
+- You can't google a vibration.
+- So Shazam breaks the sound into frequencies.
+- High notes at the top, low notes at the bottom. This is called a spectrogram.
+- Now here's the clever part. It ignores everything, except the loudest peaks.
+- Like a fingerprint, these peaks are unique to every song.
+- It pairs nearby peaks together, each pair becomes a hash.
+- Frequency 1 plus frequency 2 plus the time between them.
+- Then it searches 70 million songs instantly.
+- All of this happens in under 3 seconds.
+- That's audio fingerprinting. Follow for more.
+- How does Google Maps find the fastest route in milliseconds?
+- It uses an algorithm from 1956.
+- Here's how it works.
+- Every city is a node.
+- Every road has a cost.
+- The goal? Find the cheapest path from A to J.
+- Dijkstra starts at A and sets every other distance to infinity.
+- Then it picks the cheapest unvisited node.
+- It checks each neighbor.
+- Can I reach it cheaper through here?
+- If yes, update the distance.
+- This is called relaxation.
+- Mark the node is visited.
+- It's locked in forever.
+- Repeat until every node is settled.
+- The shortest path emerges.
+- Guaranteed optimal.
+- Ezger Dijkstra invented this in 20 minutes at a cafe.
+- No paper, no computer.
+- Follow for more algorithm breakdowns.
+- How do computers generate perfect mazes?
+- Start at any cell?
+- Pick a random neighbor.
+- Break the wall between them.
+- Move there and repeat.
+- Again, pick break move.
+- Now watch the full maze generate.
+- The green cell explores randomly
+- when stuck in backtracks in purple.
+- Every cell gets visited exactly once.
+- No loops, no shortcuts, one path between any two cells.
+- This is called a perfect maze.
+- Now let's solve it using A star.
+- I made a full video about this algorithm.
+- It explores the most promising cells first.
+- Check my A star video for the full breakdown.
+- Path found.
+- Follow for more algorithm visualizations.
+- You can't click this button.
+- That's called a dark pattern, a design trick to manipulate your choices.
+- Here are three techniques they use.
+- Confirm shaming, they make the no option sound embarrassing.
+- So you feel guilty and click yes.
+- Hidden costs, they show you a low price to get you hooked, then pile on extra fees
+- at checkout.
+- The Roach Motel, signing up takes one click, but when you try to leave, they make it
+- a nightmare.
+- These are deliberate design choices, every pixel is intentional.
+- Want more UX tricks? Follow for daily tips.
+- Same color, different feeling.
+- Here's how color tricks your brain without you knowing.
+- Three color tricks that designers use on you every day.
+- Simultaneous contrast, the pop-out effect,
+- and color temperature.
+- Trick one, simultaneous contrast.
+- The same gray looks completely different
+- depending on what's around it.
+- On a light background, it looks dark.
+- On a dark background, it looks light.
+- Context changes everything.
+- Trick two, the pop-out effect.
+- When every button screams for attention,
+- nothing stands out.
+- But make everything gray except one element
+- and your eye goes straight to it.
+- One color to rule them all.
+- Trick three, color temperature.
+- Red means danger, urgency, act now.
+- Blue means safe, trustworthy, take your time.
+- Green means go, confirm, success.
+- The same button triggers completely different emotions
+- just by changing its color.
+- High contrast makes the button pop.
+- A single accent color guides the eye
+- and color temperature tells you exactly
+- what each action means.
+- Color isn't decoration, it's communication.
+- Want more design tricks?
+- This card looks cheap and it's not the colors, it's not the font.
+- It's the spacing.
+- Four fixes.
+- Watch what happens.
+- Fix number one.
+- Padding.
+- Watch as we go from 8 pixels to 28.
+- The content pulls away from the edges.
+- Instantly it feels more intentional, more premium.
+- Fix number two.
+- Element spacing.
+- The avatar.
+- The text.
+- The image.
+- The actions.
+- The each need their own space.
+- Four pixels to 18.
+- See how each section separates one by one.
+- Fix number three.
+- Line height.
+- The text was suffocating at 1.1.
+- Watch it breathe at 1.6.
+- Suddenly it's readable.
+- Suddenly it feels designed.
+- Fix number four.
+- Breathing room.
+- The icon spread out.
+- The card gets its final polish.
+- Same card, same content, same colors.
+- Before and after.
+- The only difference is spacing.
+- Spacing isn't empty.
+- It's the most expensive pixel on your screen.
+- Follow for daily tips?
+- seven hours a day. That's how long the average person spends on their phone. Not your fault.
+- Here is how apps trick your brain.
+- Secret number one, variable rewards. When every post in your feed is the same, your
+- brain gets bored. You leave. But when some posts are amazing and others are boring,
+- your brain can't predict what's next. It's the exact same mechanism as a slot machine.
+- You keep scrolling, hoping the next one is a winner.
+- Secret number two, the Zegarnik effect. Your brain is obsessed with unfinished tasks.
+- Two stories left unwatched. One lesson left to complete. That incomplete progress bar
+- haunts you until you come back and finish it. Apps know this. That's why
+- everything has a progress indicator. Secret number three, loss aversion. Losing
+- something feels twice as painful as gaining it feels good. A 147 day streak
+- on Snapchat? You'll do anything to keep it. Not because you want to,
+- because losing it would feel devastating. Apps weaponize this fear against you
+- every single day. Secret number four, social reciprocity. Someone likes your
+- photo. You feel obligated to like theirs back. You open the app to return the
+- favor and suddenly you're browsing for 20 minutes. Every notification is a hook.
+- Every like is a trap. The cycle never ends. Variable rewards keep you
+- guessing. The Zegarnik effect keeps you coming back. Loss aversion keeps
+- you trapped and social reciprocity keeps the cycle going. How manipulated are
+- you? What's your score? Share your score. Follow for more.
+- Apps are designed so you never stop.
+- Three tricks that remove every exit point.
+- Let me show you.
+- Secret number one, pull to refresh.
+- You pull down, the spinner appears, and new content loads.
+- Sound familiar?
+- It should.
+- It's the exact same gesture as pulling a slot machine lever.
+- Same motion, same uncertainty, same dopamine hit.
+- You're gambling every time you refresh your feed.
+- Secret number two, infinite scroll.
+- When a page has a next button, your brain has to make a decision.
+- Should I continue?
+- That's an exit point.
+- But with infinite scroll, there's no decision, no end,
+- no reason to stop.
+- The content just keeps coming.
+- Secret number three, autoplay.
+- When a video ends, there's a silence.
+- Your brain wakes up.
+- Should I keep watching?
+- That's your exit.
+- But autoplay removes that gap completely.
+- The next video starts before you even think about leaving.
+- Zero pause, zero decision, zero exit.
+- Infinite scroll removes the end.
+- Pull to refresh triggers your dopamine.
+- Autoplay removes the pause.
+- Every single pixel is designed to remove your next reason
+- to leave.
+- Want more design secrets?
+- Follow for more.
+- This is Stripe's checkout button.
+- But what if we strip away all the CSS?
+- This is what you start with.
+- A raw HTML button. No styling at all.
+- Background color sets the mood.
+- Purple signals, trust.
+- White text for contrast.
+- In generous padding gives it room to breathe.
+- Border radius softens the edges.
+- Rounded corners feel friendly.
+- Switch to inter, a clean modern font,
+- and bump up the weight for confidence.
+- Box shadow adds depth.
+- This soft purple glow makes the button float off the page.
+- Instant premium feel.
+- On hover, scale it up slightly.
+- This micro interaction tells users the button is alive and clickable.
+- Now zoom out.
+- Every single CSS property was a psychological decision.
+- What UI element should I decode next?
+- Drop it in the comments.
+- Look at these two shapes one feels dangerous the other safe and your brain decided that in milliseconds
+- It's not random sharp corners trigger your amygdala the part of your brain that detects threats thorns claws teeth
+- Evolution taught you to fear sharp things
+- Rounded edges they signal safety something soft something you can touch without getting hurt
+- Tech companies figured this out years ago. Look how buttons evolved from harsh clinical interfaces to warm inviting designs that feel trustworthy
+- Now every app does it every button every card every toggle. It's all rounded all intentional
+- Once you see it you can't unsee it follow for more design psychology
+- Your pricing cards are leaving money on the table.
+- Here are three secrets to fix it.
+- This card uses three psychological tricks that make people click buy without thinking twice.
+- First, anchoring.
+- Show the high price first.
+- When people see 49 crossed out, 29 suddenly feels like a steal.
+- Their brain does the math for you.
+- Second, social proof.
+- That little most popular badge?
+- It removes all doubt.
+- If everyone is choosing it, it must be the right choice.
+- Third, loss aversion.
+- Save 40% hits different than pay less.
+- People hate losing more than they love winning.
+- Frame the discount as money they would lose without it.
+- Three tricks.
+- One card.
+- Double the conversions.
+- Save this before you forget.
+- Same modal, different feeling, here's how.
+- Three secrets.
+- Entrance and exit.
+- Backdrop in depth.
+- And the tiny details inside.
+- A cheap modal just appears.
+- Done.
+- A premium modal.
+- Spring scale with overshoot.
+- Content staggers in.
+- And when it closes, it doesn't vanish.
+- Scale down.
+- Fade out.
+- Smooth.
+- A cheap modal.
+- Flat dark overlay.
+- A premium modal blurs the background.
+- Add a deep shadow.
+- Now it floats.
+- Like it matters.
+- Finally the details.
+- Cheap buttons.
+- No feedback.
+- Premium.
+- The delete button glows on hover.
+- Press it.
+- It bounces back.
+- Even the close button responds.
+- Every pixel reacts.
+- Put it all together.
+- Spring entrance.
+- Blur backdrop.
+- Responsive buttons.
+- Now it feels expensive.
+- Design is in the details.
+- This is not a real choice. It's the decoy effect. Two plans basic $8 premium 16
+- Most people pick basic makes sense
+- Now add a third option
+- Pro $14
+- Fewer features than premium almost the same price
+- Suddenly 60% choose premium. What happened?
+- The economist does this apple does this netflix 2
+- Your brain compares what's comparable
+- Pro versus premium easy
+- $2 more way more value basic gets forgotten
+- Next time you see three options now, you know
+- The difference is a system. Here's how to build one.
+- It starts with color. Pick one hue.
+- Vary its lightness. That's monochromatic.
+- Use two opposites for contrast, complementary.
+- Or three neighbors for harmony, analogous.
+- Three techniques. Infinite palettes.
+- Next, type. Don't pick random sizes.
+- Use a modular scale. Each step is a fixed ratio.
+- Display. Heading. Body. Caption.
+- One font family. Four sizes.
+- Instant hierarchy.
+- Spacing runs on one unit. Eight pixels.
+- Stack it. Eight. Sixteen. Twenty-four. Forty. And beyond.
+- Apply it to every gap in padding.
+- Random spacing feels off.
+- And eight pixel grid feels intentional.
+- Now combine them. Color, type, spacing, radius.
+- These are your atoms.
+- Atoms build a button. That's a molecule.
+- Molecules build a card. That's an organism.
+- Small tokens. Big systems. Every pixel. Intentional.
+- This glass effect? Just four lines of CSS.
+- First, a semi-transparent background.
+- Set your RGBA to low opacity.
+- The card becomes see-through. That's your glass base.
+- Now the magic.
+- Backdrop filter blur.
+- This blurs everything behind your card.
+- Instant frosted glass.
+- Third, a subtle white border.
+- One pixel low opacity.
+- It catches light on the edges and sells the illusion.
+- Last touch, a soft box shadow.
+- This lifts the card off the page and adds depth.
+- Now it feels real.
+- And that's it.
+- Four properties. Works on anything.
+- Same recipe every time.
+- Save this for your next project.
+- Designers move things by feel. Here's why they're right.
+- Take this play button, center the triangle to its bounding box, and it looks off.
+- So designers shift it slightly right, aligning to the visual centroid instead.
+- YouTube, Spotify, Apple, they all do it.
+- A circle in a square at the same pixel size don't feel the same size.
+- The circle needs to be about 13% larger to look equal,
+- because your brain reads area, not pixels.
+- Same border radius on a nested element creates pinched corners.
+- The fix, inner radius equals outer radius minus the gap.
+- Every iOS card follows this rule.
+- White text on dark looks heavier than black text on light.
+- It's called the irradiation illusion.
+- Apple reduces font weight by one step in dark mode to compensate.
+- CSS centers the full line box, including the center space below the baseline.
+- So text in a button looks slightly low, a two pixel nudge up, and it's optically perfect.
+- Five corrections, non-mathematically necessary, all visually essential.
+- Follow for more design secrets.
+- Same content, same layout, completely different feel.
+- Rule 1. Size your eye goes to the biggest element first.
+- Every time make your headline twice the size of your body text.
+- Not 20% bigger. Twice. Rule 2. Color.
+- Pick one accent color and use it only where you want people to look.
+- Buttons, links, key numbers. Everything else stays neutral.
+- Rule 3. Contrast. Light text on dark cards.
+- Bold headings next to light body. The bigger the difference between two elements,
+- the clearer the hierarchy. Rule 4. White space. The most underrated tool in design.
+- Double the padding around your important elements. White space doesn't mean empty.
+- It means intentional. Rule 5. Typography weight. Use three weights maximum.
+- 800 for headings. 400 for body. 300 for captions.
+- Weight alone creates a reading order. 5 rules. One clear visual hierarchy.
+- Follow for more design tips that actually work.
+- This is Fitz's law. The time to reach a target depends on two things. How far it is and how big it is.
+- Make buttons bigger. Put them closer to where users already are. That's it.
+- See this mobile nav? The most important action is at the top but your thumb is at the bottom.
+- Now flip it. Put the primary action within thumb reach. Watch the tap rate jump from 12% to 34%.
+- Here's the trick no one talks about. Right-click menus, floating action buttons, inline edit.
+- They all reduce distance to zero. The best target is the one already under your cursor.
+- Follow for more design laws that actually work.
+- Your Figma designs look great, but static mocks, they don't show intent.
+- Stakeholders can't feel the experience.
+- With FigmaMake, just type what you want.
+- Switch to a light theme. Add entrance animations.
+- Click anything and refine it. Your design system carries over.
+- Every component, every style. Interactive prototype.
+- Ready to test in minutes. Designers explore more options.
+- Faster. PMs go from PRD to prototype in minutes.
+- Founders sell the vision today. No code required.
+- That's FigmaMake, from idea to prototype in minutes.
+- Try it free. Link in bio.
+- Proximity. Close things feel related. Far things feel separate. Your brain does this automatically.
+- Before you read a single word, watch this toolbar. Every item equally spaced, your eye has nowhere to land.
+- Now group them by function, navigation, actions, settings, instantly scanable.
+- Same with forms, name an email group type. They are personal info.
+- Card number below with more space, that is a separate section. Zero dividers needed.
+- A real dashboard sidebar. Before, flat list, everything the same distance apart.
+- After, grouped by category, same links, completely different clarity.
+- One rule, zero design degree needed. Follow for more.
+- White space isn't empty. It's breathing room. There are three types.
+- Micro-white space, the padding inside a button. Macro-white space, the margins between sections.
+- An active white space, intentionally large gaps that draw your eye to what matters.
+- Watch this card. Cramped version. 16 pixel padding. Eight pixel gaps. Now double it.
+- 32 pixel padding. 16 pixel gaps. Same content, but now it feels premium.
+- Follow for more design tricks that change everything.
+- Same card once it's flat, the other floats.
+- Three layers make the difference.
+- A tight contact shadow at the base.
+- A soft elevation glow behind.
+- And a subtle perspective shift that tricks your brain into seeing real depth.
+- Here's what makes it feel expensive.
+- Tint your glow with your brand color.
+- Purple glow in a purple app.
+- Blue glow in a fintech dashboard.
+- The shadow becomes part of the design, not just an afterthought.
+- Follow for more design details that make the difference.
+- Save this one.
+- Same content. One is chaos, the other snaps to a grid.
+- The grid is not 12 equal columns. It is a ratio system.
+- 4 plus 8 gives your content hierarchy.
+- 6 plus 6 makes it equal.
+- 3 plus 9 pushes everything to one side.
+- And when the screen shrinks, the grid does not disappear.
+- It reconfigures.
+- 12 becomes 6.
+- 6 becomes 4.
+- 4 becomes 1.
+- Every breakpoint is a grid decision.
+- Now look at the space between.
+- 8 pixel gutters feel tight and technical.
+- 24 feels balanced.
+- 40 feels editorial and luxurious.
+- The gutter is a design choice not a default.
+- And the best designers?
+- They know when to break it.
+- A hero image that bleeds full width.
+- A pull quote that spans the margin.
+- That is not chaos.
+- That is contrast.
+- The grid is not a constraint.
+- It is a superpower.
+- Save this.
+- Same gradient, one looks cheap, the other looks expensive.
+- Rule 1, stay within 60 degrees on the color wheel.
+- Colors close together blend naturally.
+- Colors far apart clash and create visual noise.
+- Stick to neighboring hues for smooth, professional gradients.
+- Rule 2, direction changes everything.
+- Zero degrees feels flat and generic.
+- 45 and 90 are forgettable.
+- But 135 degrees, that is the premium angle.
+- It adds depth and dimension to any surface.
+- Rule 3, forget linear gradients.
+- Mesh gradients use multiple color points for organic, natural transitions.
+- They create depth that a two color gradient simply cannot achieve.
+- Rule 4, gradient on text.
+- Do it wrong and it is unreadable.
+- Do it right and it is a statement.
+- Use gradients on headlines only.
+- Keep body text solid for readability.
+- Follow for more design rules.
+- These four rules will transform your gradients from cheap to premium.
+- Same loading time, completely different feeling.
+- Your brain hates waiting, but it loves predicting.
+- A spinner says, wait, a skeleton says, here's what's coming.
+- That preview turns anxiety into anticipation.
+- Direction matters, shimmer left to right.
+- You're reading direction.
+- Your eyes follow it naturally.
+- Reverse it and something feels off.
+- Generic rectangles are lazy.
+- Match the skeleton to your actual content.
+- Circle for avatars, short line for names, long lines for text.
+- The closer the preview, the faster it feels.
+- Level up, don't wait at all.
+- When the user clicks like, show it instantly.
+- If the server fails, roll back.
+- The UI lies, but it feels honest.
+- Stop making users' way.
+- Make them anticipate.
+- Follow for more design psychology.
+- 1.618, the golden ratio, applied to spacing, start with 8 pixels.
+- Multiply by 1.618, 13, 21, 34.
+- Every gap follows this natural scale.
+- Random padding becomes rhythm.
+- Now layout, split your screen at 61.8 to 38.2.
+- Content on the large side, actions on the small side.
+- This is why Apple product pages feel so effortless.
+- Now topography, body text at 16.
+- Subheading, 26.
+- Heading, 42.
+- Display, 68.
+- Each step times 1.618.
+- Stripe, linear, Airbnb.
+- They all use this exact scale.
+- Most design systems fail because they skip these five things.
+- First, a semantic color system.
+- Do not use raw hex values everywhere.
+- Name your colors by purpose, background, surface, brand, success, error.
+- Then build a primary scale.
+- Nine shades from dark to light.
+- One source of truth.
+- Second, a type scale.
+- Not random font sizes.
+- A system where every step is intentional.
+- Display, heading, body, small.
+- Each with its size, weight, and line height.
+- Hierarchy you can feel.
+- Third, consistent spacing.
+- Pick a base unit.
+- Four pixels.
+- Every margin, padding, and gap is a multiple.
+- Your layout stops looking random and starts feeling intentional.
+- UI components with every state.
+- Not just the happy path.
+- Default, hover, active, focus, disabled.
+- Buttons, inputs, cards, badges.
+- Build once, use everywhere.
+- Fifth, purposeful motion.
+- Every animation needs the right easing and duration.
+- Ease out for enters.
+- Ease in for exits.
+- Never block the user.
+- 300 milliseconds max for interactions.
+- I packed all five into one kit.
+- Tokens, components, animations.
+- Ready to use Lincoln Bio.
+- Your empty state is your first impression, most apps waste it.
+- First rule, a blank screen tells users nothing is wrong.
+- One tiny illustration changes everything.
+- Second, error copy sounds corporate.
+- Your empty state should sound human, like a product, not a log file.
+- Third, every empty state needs a primary action, not a refresh.
+- The next step users would take if they knew what to do.
+- Fourth, there are four kinds of empty.
+- First run is different from no results.
+- Error is different from filtered out.
+- Design each one.
+- Fifth, the empty state is your best onboarding moment.
+- Use it to teach what the feature does before users touch it.
+- Save this for your next empty screen.
+- Follow for more UX rules.
+- Most toast break three of these five rules.
+- Rule one, position,
+- desktop, toast, live bottom right,
+- mobile ghost top, never centered.
+- Center blocks what users are actually doing.
+- Rule two, timing, info dismisses at four seconds.
+- Warnings hold seven, errors stay until the user acknowledges.
+- A fixed timer is a bug.
+- Rule three, stacking, maximum three visible.
+- New ones push old ones up with spring physics.
+- Damping 20, stiffness 180, anything else feels cheap.
+- Rule four, always dismissable.
+- A close button, swipe on mobile, pause on hover.
+- If users can't escape your toast, it's not a toast.
+- It's a modal.
+- Rule five, color coding.
+- Each type needs an icon plus a left border color.
+- Background tint alone isn't enough.
+- Six percent of users can't distinguish it.
+- Follow for more design details.
+- Save this for your next toast implementation.
+- Stop using skeletons for everything, loading as a system, skeleton when you know the shape,
+- content like cards, lists, articles, and the weight is over 300 milliseconds.
+- It tricks the brain into thinking the page already loaded.
+- Spinner is for short weights under three seconds.
+- When you do not know the duration and you just need to say something is happening, never for full page loads.
+- Progress bar when you know the percentage, file uploads, installs anything over three seconds.
+- It builds trust because users see the end coming.
+- Optimistic UI is the promo.
+- Likes, saves, bookmarks, mutations that succeed 99% of the time, show the result instantly and roll back only if it fails.
+- And the rule nobody tells you, under 300 milliseconds, show nothing.
+- A flash of loading state is worse than a slight delay.
+- Your brain reads it as a bug.
+- Save this for your next UI.
+- Follow for more design systems.
+- Your drop-down is broken.
+- Rule 1. Make the trigger obvious.
+- A correct arrow, a hover state, and a minimum 44 pixel click target.
+- Users should never wonder if it is clickable.
+- Rule 2. Flip on edge.
+- When the drop-down hits the viewport bottom, it opens upward.
+- Never clip the last item off the screen.
+- Rule 3. Keyboard navigation is not optional.
+- Arrow keys to move. Enter to select.
+- Escape to close.
+- Every user deserves access.
+- Rule 4. Past 10 items. Add search.
+- Filtering beats scrolling every single time.
+- Above 100 items, virtualize the list.
+- Rule 5.
+- Animate in under 150 milliseconds.
+- Fast enough to feel instant, slow enough to feel smooth.
+- Anything longer feels janky.
+- Save this before your next drop-down.
+- Follow for more UI systems.
+- Your tooltip is annoying.
+- Rule 1. Wait 300 milliseconds before showing.
+- Instant tooltips fire every time a cursor passes by.
+- That is noise, not help.
+- Rule 2. Point with an arrow.
+- The tail connects the tooltip to its trigger.
+- Without it, users cannot tell what you are explaining.
+- Rule 3. Flip near viewport edges.
+- A tooltip cut off by the screen is worse than no tooltip at all.
+- Detect the edge, flip the position.
+- Rule 4. Dismiss everywhere.
+- Mouseleave. Escape key. Focus out. Tap outside.
+- A sticky tooltip traps the user.
+- Rule 5. Maximum 300 pixels wide.
+- One sends maximum.
+- A tooltip is a hint, not documentation.
+- Save this before your next tooltip.
+- Follow for more micro-UX rules.
+- 6-form states, most apps ship 2.
+- State 1, default.
+- Label outside, helper text below.
+- Don't hide the label inside the placeholder.
+- It vanishes the moment the user types.
+- State 2, focus.
+- The ring needs three to one contrast against the background.
+- Most apps ship a soft blue glow that fails accessibility.
+- State 3, error.
+- You need three things.
+- A color shift, an icon, and a message below.
+- A red border alone is invisible to 12% of users
+- with color vision deficiency.
+- State 4, success.
+- A green check inside the field, not a toast.
+- The field itself confirms what just happened.
+- State 5, disabled.
+- Use a gray scale background, not opacity 50%.
+- Curse are not allowed.
+- Hides intent without hiding the field from screen readers.
+- State 6, loading.
+- Spinner inside input disabled.
+- Prevents the double submit bug that ships in production every week.
+- Acing forms need this state.
+- Six states.
+- One forgotten equals one perceived bug.
+- Save this for your next form.
+- Follow for more system thinking.
+- Five nav patterns pick wrong lose users.
+- Tab bar, mobile only, three to five top level destinations max.
+- Beyond five users can't parse what's there.
+- Always visible, always thumb reachable.
+- Side bar, desktop only.
+- Use it when content is hierarchical
+- or when you have more than five sections.
+- Persistent, collapsible, but never hidden behind a click.
+- Hamburger, mobile only, secondary content, settings,
+- account support.
+- Never your primary navigation.
+- Studies show 40% fewer users click hidden menus.
+- Command palette, power users only.
+- CMDK opens search driven navigation.
+- Linear, notion, raycast.
+- Never your primary nav for new users.
+- They don't know it exists.
+- Breadcrums, only when hierarchy goes deeper than two levels.
+- They show position, not navigation.
+- Don't ship them in a flat structure.
+- They confuse more than they help.
+- Mobile equals tabs, desktop equals sidebar.
+- Everything else has a specific job.
+- Save this for your next IA decision.
+- Your error states are killing users, five fixes.
+- Type the error first, validation, network, server, permission.
+- Each one needs a different visual pattern.
+- Don't show a 500 modal for a typo.
+- Every error needs a way out.
+- Retry, refresh, contact us.
+- A dead end is the worst experience you can ship.
+- Severity decides a service.
+- Inline for recoverable.
+- Toast for transient.
+- Modal only when nothing else works.
+- Most apps overuse modals.
+- Replace an error occurred with lost connection, reconnecting in five seconds.
+- Humans read humans, not machines.
+- Inline validation kills 80% of errors before they happen.
+- Disables submit until valid.
+- Show progress.
+- Catch problems early.
+- Save this for your next error state.
+- Entrances live between 200 and 300 milliseconds.
+- Faster feels broken, slower feels heavy,
+- Page transitions, modals, panels,
+- Exits are faster than entrances,
+- 150 to 200 milliseconds.
+- Snapier, the user already decided,
+- don't make them wait.
+- Feedback animations stay under 100 milliseconds.
+- Button press, hover, toggle.
+- Anything slower feels laggy, not responsive.
+- Attention animations need 5 to 800 milliseconds with bounce.
+- Errors, notifications, the wiggle, slow enough to notice.
+- Fast enough to not annoy.
+- List stagger by 50 milliseconds per item,
+- not 30, not 100.
+- The sweet spot where motion guides the eye.
+- Save these numbers for every animation you ship.
+- Your memory is ushaped.
+- The first item benefits from primacy,
+- the last from recency, items two through eight,
+- they vanish.
+- This is the serial position effect.
+- Apply to your navbar, logo first, conversion, CTA last.
+- The five items between them?
+- Most users won't recall them,
+- so put your weakest links in the middle,
+- your strongest at the edges.
+- Apply to landing pages.
+- Lead with your strongest unique value prop,
+- end with your strongest proof.
+- Testimonial, logo wall, founder known.
+- The middle is the skipping zone.
+- Don't bury the gold there.
+- Apply it to on-boarding folks.
+- Slide one hooks.
+- Slide end pays off.
+- The slides between get-scrown pass.
+- Move your filler to the middle,
+- your magic to the brokets.
+- Save this for your next layout.
+- Follow for more designs I have with you.
+- This bar pulls you in, this one doesn't.
+- Here's why.
+- Your brain treats unfinished tasks as open loops.
+- They stay in active memory up to twice as long as completed ones.
+- This is the Zygonic effect.
+- That's why every successful onboarding shows a checklist with one or two items unchecked.
+- The incomplete state pulls you back to finish it.
+- 100% complete?
+- You forget.
+- 80% it nags.
+- LinkedIn knows.
+- Your profile says add three more skills.
+- For years, that's not a suggestion.
+- That's a deliberate, zygonic trigger keeping you in the app.
+- But the rule has a catch.
+- It only works for tasks the user actually wants to finish.
+- A 30% bar on a marketing email isn't motivation.
+- It's friction.
+- Use it on outcomes, not chores.
+- Save this for your next onboarding.
+- Same UX, different memory, here's why.
+- Your brain doesn't average experiences.
+- It only remembers the peak moment in the end.
+- This is the peak end rule.
+- Two-second flow or two-day vacation, same wiring.
+- 60 seconds, identical form, identical loading.
+- But one ends with a confetti animation.
+- The other just stops.
+- Same time spent, but the first one rates 40% higher in memory.
+- Now design intentional peaks.
+- The aha moment when filters click,
+- the shipping date that beats expectation,
+- one delight beats five neutral interactions.
+- But the rule cuts both ways.
+- A perfect onboarding that ends with a payment error?
+- Users only remember the error.
+- The 99% that worked is gone.
+- Save this for your next user flow.
+- Search is a system, five parts, most apps skip them.
+- Placeholder copy is your first onboarding.
+- Search tells nothing.
+- Search by name, SKU or brand tells everything.
+- Empty state is an empty.
+- Recent searches load when users focus.
+- One click fills the bar.
+- Friction drops to zero.
+- Auto-complete ranks results by clicks, not alphabet.
+- Each option shows a category badge.
+- Three results beat 10.
+- Arrow keys navigate results.
+- Enter selects, escape closes.
+- The focus ring must stay visible.
+- Zero results shouldn't be a dead end.
+- Suggest alternatives, popular searches or category jumps.
+- Bad empty states lose users at the worst moment.
+- Save this for your next search bar.
+- The best UI feels invisible until it fails.
+- Same date, six clicks or one.
+- Presets covered 90% of cases.
+- Today, yesterday, last seven days, last 30 days, last quarter.
+- Custom range for the rest.
+- Highlight the range.
+- Hover paints a preview.
+- Click once for start.
+- Click again for end.
+- Drag the edges to refine.
+- Show two months side by side.
+- Ranges cross months.
+- Don't make users click next four times, three months on widescreens.
+- Arrows move the cursor, type the date directly.
+- Enter validates, escape kills.
+- Page up jumps a month.
+- Shift page up jumps a year.
+- Mobile is not a popover.
+- Full screen sheet.
+- Calendar scrolls vertically.
+- Today stays at the top.
+- Big confirm button at the bottom.
+- Stop letting your tabs jump.
+- Tabs are a system.
+- The underlying never teleports, it slides.
+- Spring config matches the content fade, slow in, fast out.
+- Eight tabs, one screen.
+- Don't wrap to a second line.
+- Scroll horizontal.
+- Edge fades show what's coming.
+- Chevron buttons on desktop.
+- Arrows move between tabs.
+- Home jumps first.
+- End jumps last.
+- Tab moves to the next focusable group.
+- Focus ring and active state never share a color.
+- On mobile tabs collapse.
+- Segmented control under five.
+- Bottom sheet over five.
+- Never just scale down the desktop version.
+- Content never cuts.
+- Pause 80 milliseconds.
+- Fade in.
+- Match the height to avoid layout shift.
+- Your brain reads the transition as one motion.
+- Save this for your next dashboard.
+- 12 fields, one wall, four steps, one path. The brain reads three fields without effort.
+- 12 in a row, trigger scroll fatigue. Chunking lowers cognitive load before it kills it.
+- Progress shows where you are. Linear bar, numbered dots, step labels, pick one.
+- Users need to feel the end is close. Group fields by context, not by count. Personal,
+- shipping, payment, review. Each step earns its own screen. Random splits feel arbitrary
+- and slow. Validate inside the step, not at the end. Wrong email on step one shouldn't
+- service on step four. Block next when invalid. Inline red beats final screen rejection.
+- Save state on every step change. Back button preserves data. Refresh too.
+- Lose the form once. You lose the user forever. Follow for more UX systems. Save this for your
+- next sign up flow.
+- Notifications are a system. Pick wrong users tune out.
+- Toast slides in the corner.
+- Banner takes the full top.
+- Model blocks everything.
+- Batch just sits there.
+- Same content for different volumes.
+- A new message.
+- Toast.
+- Server is degraded.
+- Banner.
+- Card declined.
+- Model.
+- Three unread comments.
+- Batch.
+- Severity picks the surface.
+- Toast auto-dismiss in four seconds.
+- Add an undo for destructive actions.
+- Banner stay until users click X.
+- Models demand a choice before anything else moves.
+- Batch is way quietly until cleared.
+- Three toasts.
+- They breathe in a stack.
+- Three models.
+- Train wreck.
+- Mixed surfaces by severity.
+- Never by habit.
+- Wrong surface equals zero attention.
+- two toggles, one snaps, one morphs. Rail width is knob diameter times two. Padding equals knob
+- radius. These ratios make the knob feel anchored. Don't snap more for properties at once. Rail color,
+- knob slide, knob shadow, label cross fade, all in 250 milliseconds, ease out. Space bar toggles,
+- visible focus ring. Area announces the state change. Skip these and it's a fake button. Real
+- switches work without a mouse. Flip first, spinner in the knob. Server says no. Roll back. The user never
+- waits for the network. Follow for more UI components. Save this for your next switch.
+- Grab a card, the board does the thinking.
+- Curse or changes, card lifts, background fades,
+- three signals say I'm holding this, no signal,
+- feels stuck.
+- Drop zone speak first, hover a column, insertion line.
+- Hover a zone, fill highlight, no preview equals blind drop.
+- Can ban snaps to columns, Figma drops anywhere,
+- snap for structured lists, free for Canvas,
+- pick the wrong one, and users fight your UI.
+- Bad drop happens, toast pops,
+- move to done, undo.
+- Five seconds to take it back, saves the panic.
+- Follow for more interaction patterns,
+- save this for your next board.
+- Your star rating is lying to your users.
+- Hover fills the stars before you click.
+- Most widgets only react after the click.
+- Show the user where they're about to land.
+- Move the cursor away and it snaps back.
+- Preview and selection are two different layers.
+- Mix them up and the value flickers on every hover.
+- A 4.4 average is not five full stars.
+- Round it up and you're lying to people.
+- Render the real fraction with a clipped half star.
+- Fill them left to right, 30 milliseconds apart.
+- That tiny stagger is the satisfying part.
+- Pop them all at once and it feels dead.
+- Pair the discrete stars with one continuous ring.
+- The arc reads faster than any number.
+- Stars to rate a ring to summarize.
+- Follow for more UI anatomy.
+- Save this before you ship another rating.
+- This charge screams 400%, it's 4%.
+- The axis never started at 0.
+- Trunkate the baseline and a 2% gap looks like a cliff.
+- Bar charge started at 0, no exceptions.
+- Bar's compare values side by side.
+- Lines show change over time.
+- Pie charts break the moment you pass five slices.
+- Your eye can't rank angles.
+- Color is in decoration, it's encoding.
+- Categorical for groups, sequential for scale,
+- diverging for above and below.
+- One accent for the point, the rest goes gray.
+- Heavy grid lines, 3D bars, drop shadows, all noise.
+- Tough to call it the data ink ratio.
+- Every pixel should be data.
+- Label the line directly, drop the legend.
+- Same numbers, squish the chart flat and the trend dies.
+- Stretch it tall and it spikes.
+- Aim for slopes near 45 degrees.
+- That's where your eye reads change best.
+- Follow for more UI design, save this for your next dashboard.
+- Drag to 47 or 48, your finger can't tell.
+- A four pixel track is a coin toss.
+- Extend the hit area far past the line.
+- The whole row should respond to a drag.
+- A bear track gives no sense of progress.
+- Fill everything left of the thumb.
+- Now the value reads before you even check it.
+- Continuous sliders never land clean.
+- Snap to steps and every stop is exact.
+- Volume, ratings, price, most values are discrete.
+- Users drag blind without a number.
+- Float the exact value above the thumb.
+- Show it while they move, then let it fade.
+- One thumb sets a point.
+- Two thumbs set a range.
+- Min and max captured in a single control.
+- A mouse is not the only input.
+- Arrow keys nudge by one step.
+- Home and end jumps straight to the edges.
+- Type 16 digits, watch them become a card.
+- Raw digits are a blur.
+- Group them 4 by 4 as they type.
+- 16 numbers turn into a card you can read.
+- The first digit names the brand.
+- 4 is Visa, 5 is MasterCard.
+- Show the logo the instant it's known.
+- Insert a space and the cursor jumps back.
+- Smart fields hold the correct where the finger left it.
+- Nothing feels worse than retyping.
+- Don't flag an error on the first keystroke.
+- Validate on blur.
+- Forgive while they type.
+- Red means done and wrong, not unfinished.
+- Someone paste a number full of dashes.
+- Strip the noise and re-formatted.
+- Never reject a value you could clean yourself.
+- Format what they see.
+- Store the raw digits underneath.
+- The mask is for humans.
+- The value is for code.
+- Follow for more Form UX.
+- Save this for your next checkout.
+- 200 results, three taps, 12 left.
+- A chip lives in three states.
+- Idle, active, disabled.
+- If active looks like idle, the filter feels broken.
+- Pick two colors and results grow.
+- Add a size and a shrink, or inside one group and across the groups.
+- Every tap needs an answer.
+- Update the result count the moment a chip flips.
+- Silence makes users tap twice.
+- Stacked filters trap people in a corner.
+- One clear all button resets the set.
+- Parot with accounts so they know what it wipes.
+- Always leave an exit.
+- Ten chips never fit a phone.
+- Scroll them sideways in one row.
+- Fade the edge so users feel there is more.
+- Rapping into a wall buries the results.
+- Filters out of site get forgotten.
+- Keep the active ones pinned on top.
+- Users should see why the list shrank.
+- Save this for your next product page.
+- Paste a six-digit code. Watch the boxes fill themselves.
+- Most inputs choke on a pasted code. Strip the spaces, drop one digit per box, one paste, six boxes done.
+- Type a digit, jump to the next box. Hit Backspace on empty, jump back. Your hands never leave the keys.
+- It looks like six inputs. It is one value split across six slots. Track one string, not six states.
+- On mobile, force the number pad with input mode. Then let the phone auto fill the texted code.
+- The user taps nothing. No code arrives, offer Resend, but lock it behind a 30-second timer.
+- Otherwise, people hammer it and rate limit themselves. Wrong code shakes, clears, and refocuses box one.
+- Right code locks every box in green. Feedback is instant. Never a silent fail.
+- Follow for more UI systems. Save this for your next auth flow.
+- 10,000 rows, jump straight to page 500. Offset pagination hides a bug, add one row at the top
+- and every page shifts down. People see the same item twice. Cursors fix the drift,
+- paginate by after this ID, not skip 500. The list stays stable as data changes.
+- Numbered, load more or infinite scroll, numbered for jumping, load more for control, infinite for
+- feeds. Each one fits a different job. Do not render 500 page links. Trunkate, first a gap, the current
+- pages, a gap, the last. Always keep first and last reachable. Hit back from a detail page,
+- land on the row you left not at the top, restore scroll or you lose your place. Put the page number
+- in the URL. Page 500 becomes a link you can share or refresh. State lives in the address bar.
+- Follow for more UI systems. Save this for your next data table.
+- Same file, one feels broken, one feels safe.
+- Drag a file over, nothing reacts, users hesitate.
+- A drop zone has to answer back.
+- Border, glow, copy shift.
+- Three signals before the drop.
+- A spinner hides the truth.
+- Show percent, show time left.
+- Honest progress lets your user decide,
+- wait or walk away.
+- Upload dies at 90%.
+- Never make them start over.
+- Inline retry keeps the file loaded.
+- One tap resumes the upload.
+- A file name is not feedback.
+- Show the thumbnail, the type, the size.
+- Visual proof you received the right file.
+- 10 files at once.
+- Each one gets its own progress, its own retry.
+- One failure never blocks the other nine.
+- Follow for more UX engineering.
+- And save this for your next upload flow.
+- 8 characters, one symbol, still weak. Capital P at signs 0. Passes every rule, cracks in two hours.
+- Strength is entropy, not check boxes. Length beats symbols. Rules revealed after submit.
+- Rage. Show the checklist while they type. Each requirement ticks live. Green before they hit the button.
+- A red bar says weak, a growing bar says almost... Strength meters coach in real time. Errors only punish after
+- the fact. Masked dots cause typos. Give them the eye toggle. And never block paste.
+- Password managers type stronger passwords than humans. The strongest pattern, offer the password
+- Shand, one tap. Generated, unique, saved. Zero typing. Zero weak choices. Zero reuse.
+- Follow for more Form UX, note and save this for your next sign-up flow.
+- Pick a color, your whole UI answers.
+- Hex is for machines.
+- OKLCH reads like a human.
+- Lightness, Chroma, Hue.
+- Change one number, get a predictable shade.
+- A picker without memory wasting your day.
+- Recent swatches, save palettes.
+- Your last five picks, one tap away.
+- Check contrast at pick time, not in review.
+- A live ratio badge flips red to green, ero.
+- Bad pairs die before they ship.
+- Transparency lies on white, a checkerboard tells the truth.
+- Preview alpha on light and dark before you commit.
+- One pick builds the system.
+- Generate tints and shades from a single hue.
+- Ten tokens, one decision.
+- Follow for more design tooling.
+- And save this for your next design system.
+- The error fires while you're still typing. Validate only on submit and they feel 10 fields blind,
+- hit the button and everything turns red at once. Now they're scrolling up,
+- hunting for what went wrong. Validate on every keystroke and you punish them midword. They type
+- the first letter, you scream in valid email, technically correct, completely cruel. Validate on blur,
+- wait until they leave the field then check it. They've finished the thought so the feedback lands
+- as helpful, not nagging. Once the field is wrong, the rules change. Switch that one to live and clear
+- the error, the instant they fix it. Don't make them submit again to find out they're forgiven.
+- A green check is feedback too. Confirm the field is right, don't only flag it wrong. Silence after
+- effort feels like the form is judging them. Follow for more Form UX, save this for your next build.
+- Same form, different words, one converts. Submit as a chore, it tells you nothing about what happens next.
+- Create my free account as a promise. That label is the last thing they read before committing.
+- Make it the payoff. Invalid input helps no one. It names the problem and walks away.
+- That email's taken, want to log in? Hands them the fix. A good error is a detour sign, not a dead end.
+- An empty inbox isn't a blank screen. It's your best chance to teach the first action.
+- Show one button, one next step. Instead of a void that looks like a bug.
+- Placeholder text is not a label. It vanishes the moment they start typing, taking the question with it.
+- Now they're staring at an answer with no idea what it was for.
+- Write like a person, not a server. No real human ever says operation failed or invalid entry.
+- Your words carry the brand louder than the color palette ever will.
+- Follow for more UX writing. Save this for your next form.
+- Click like, one waits, one feels instant.
+- The slow one waits for the server before anything moves.
+- The fast one updates the screen first, then sinks in the background.
+- Same network, one just stop waiting.
+- Your brain reads anything under 400 milliseconds as instant.
+- Pass that, a spinner reads is broken.
+- Even when it works fine, you're not buying speed.
+- You're buying the feeling of it.
+- So what if the request fails?
+- The fast one rolls back.
+- The like undoes itself.
+- The count returns to where it was.
+- Optimistic isn't ignoring errors.
+- It's betting on success.
+- This is Optimistic UI.
+- You assume the happy path, render it now,
+- and reconcile when the server replies.
+- 99% of the time, it was right anyway.
+- But not everywhere.
+- Never fake a payment, a transfer, or anything you can undo.
+- Show those the truth, even if the truth is a spinner.
+- Follow for more [source].
+- Save this for your next build.
+- Press tab, where do the focus go? Outline none is not a style choice. It's a lawsuit.
+- A ring needs two pixels, an offset, and contrast on every background. If you kill the default,
+- ship a better one. Mouse users never asked for a ring. Keyboard users can't work without one.
+- Focus visible tells them apart. Click no ring. Tab ring. Both sides win. Focus follows the DOM,
+- not your layout. Reorder columns with CSS and tabs starts teleporting across the page. Visual order
+- and DOM order have to match. A modal opens. Focus must lock inside. Tab cycles through the dialog
+- and wraps around. Escape closes it and hands focus back to the button that opened it. 40 links
+- stand between tab and your content. A skip link jumps past all of them in one press. Invisible until
+- focused. First element on the page. Follow for more UX engineering. Save this for your next
+- accessibility pass.
+- Deleted, you have five seconds. Are you sure Punishes Everyone for one person's mistake?
+- Undo Punishes Nobody. The action happens instantly and regret gets a second chance.
+- The file left your screen, not the database. A deleted flag, 30 days in trash, then it's gone for real.
+- Deletion is a state, not an event. Some actions have no way back. That's where friction belongs.
+- GitHub makes you type the repo name before it deletes. Earn the irreversible.
+- One undo is a toast. A stack is a time machine. Command-Z walks back through every step in order.
+- Figma remembers everything you did. Your app can too. Gmail holds your email for 10 seconds after
+- send. The delay is the feature. You catch the typo, the wrong recipient, the reply all disaster.
+- Follow for more [source]. Save this before you delete something.
+- Swipe right, archived, swipe left, gone.
+- Every swipe hides two thresholds.
+- A short pull reveals the buttons, a pause, a choice.
+- Pull further and you cross the commit line.
+- The action fires on release.
+- Under the finger, the row resists like a rubber band.
+- At the commit point, the icon pops and the resistance dies.
+- That tiny haptic beat is the whole interaction talking to you.
+- Direction is a language.
+- Right for safe actions, archived, mark is red.
+- Left for destructive ones.
+- Swap the sides and muscle memory deletes the wrong email.
+- Gestures are invisible.
+- New users never find them alone.
+- So peek the first row on first launch.
+- Buttons half revealed, then settle back.
+- One hint and the pattern is learned for good.
+- A full swipe deletes in one motion, no dialogue.
+- That speed only works with a net.
+- A toe slides in, undo, five seconds of grace.
+- Follow for more mobile UX.
+- Save this for your next app.
+- Right click near the edge. Watch the menu flip. A context menu measures before it opens.
+- No room below it flips up. No room right. It mirrors left. Anchored to your cursor,
+- always inside the viewport. 12 flat actions read as noise. Group by intent, split with dividers,
+- rename with duplicate, share with copy link, and delete alone at the bottom in red. Submanus die when
+- the cursor drifts. So Figma draws an invisible triangle from cursor to submenu. Inside that path,
+- the menu holds. That's hover intent. Power users never aim. Arrows walk the list, letters jump,
+- press D, land on duplicate. Escape closes one level, not the whole thing.
+- Mobile has no right click. A long press opens the same actions as the bottom sheet.
+- One menu system, two triggers. Context menus are a system. Follow for more UX engineering.
+- Hold the delete, release early, nothing dies.
+- The ring is the confirmation.
+- 300 milliseconds of commitment replace a dialogue.
+- Release early and the action never fires.
+- Are you sure?
+- Yes, nobody reads that.
+- Name the action, delete project, keep project.
+- The verb is the warning.
+- Destructive buttons never sit where confirm lives.
+- Muscle memory clicks primary spots blind.
+- Move delete away and autopilot can't reach it.
+- Red is a budget, spend it on destruction only.
+- A red log out button cries wolf, then delete looks routine.
+- GitHub buries deletion in a danger zone.
+- Bordered, labeled last position on the page.
+- Geography is friction.
+- Some platforms add a cool down.
+- Deletion scheduled, 14 days to cancel.
+- Time is the last line of defense.
+- Dangerous actions are a design language.
+- Save this before you ship a delete button.
+- Three cursors land on your canvas. None of them are yours. The server sends 10 positions a second. Your screen draws 60.
+- Interpolation fills the gaps so cursors glide instead of teleporting.
+- Every user gets a color, hashed from their ID. Same person, same color, every session, identity you can track from the corner of your eye.
+- Avatar stack before anyone speaks. Three faces, then a plus five counter. You feel the room before you read a single name.
+- Sarah grabs a card. It glows in her color locked. Two people editing one shape is a corrupted shape. They lock prevents the conflict before it exists.
+- Click an avatar in your viewport follows theirs. Their pans, their zooms, live, a design review without a screen share.
+- Multiplayer is a system. Follow for more UX engineering. Save this for your next collab feature.
+- Click the title. It's an input now. Nothing moved.
+- Editorable text has to whisper it.
+- A pencil on hover. A soft background tint.
+- No signal and users file tickets to change a title.
+- The swap keeps every pixel in place.
+- Same font, same size, same padding.
+- Border made transparent.
+- One jump in the illusion collapses.
+- Enter commits.
+- Escape cancels. Everyone agrees.
+- Blur as the fight.
+- Notions saves on click away.
+- Spreadsheets discard.
+- Pick one rule and never break it.
+- Save optimistically.
+- The text updates on screen while the request is still flying.
+- If the server fails, roll back, keep the draft. Say why.
+- Air table makes every cell editable.
+- Docs make you ask.
+- More power means more accidents.
+- Match the mode to the cost of a typo.
+- Inline editing is a system.
+- Save this for your next editor.
+- Your AI ships database-shaped interfaces.
+- 12 columns every field in the schema.
+- Deletes its next to edit on every row.
+- No empty state, no loading state.
+- One misclick from disaster.
+- This one gets rebuilt live.
+- One command.
+- It asks who uses this page and what's the worst mistake they could make.
+- Support team, wrong account deletes.
+- So delete moves behind a type confirmation.
+- Search becomes the primary action.
+- 5 columns, not 12.
+- It specs every state before writing code.
+- Loading, empty, error, success, offline, partial.
+- The skeleton matches the final layout.
+- Already shipped? Point the auditor at any screen.
+- You get a severity ranked fix list, not advice.
+- 6 skills, 2 sub agents, 3 commands.
+- Senior designer reasoning on every prompt.
+- It's called UX Engine Built for Cloud Code.
+- Link in bio, save this before your next bill.
+- Saved, it wasn't. Your Wi-Fi died midword. Nothing saves on every keystroke.
+- A timer starts when you pause, resets when you type. Silence for 800 milliseconds,
+- then one clean right. That pill is a state machine. Typing, saving, saved, offline, error.
+- Users trust the pill more than the feature. Never let it lie.
+- Offline every edit joins a local queue. A badge counts what's waiting.
+- Reconnect and the queue drains in order. Oldest first. Two tabs, one document.
+- Last right whens means someone's hour disappears. Merge the changes or warn. Never overwrite in silence.
+- Closing with work unsaved, the browser blocks the tab and asks. One ugly dialogue beats an afternoon
+- retiped. Auto-save is a system. Follow for more UX engineering. Now save this one manually.
+- Most of this page is harmless. The bottom deletes everything.
+- Toggle's apply instantly. Flip, done.
+- Identity fields don't. They get a save bar and a cancel.
+- Match the model to the blast radius.
+- 40 settings in one list reads like a phone book.
+- Group by task. Hide advance behind one click.
+- Stripe splits by job. Payments, billing, team.
+- Power users never scroll. They search.
+- One input finds any setting buried three levels deep.
+- I like the match show the path.
+- Every change setting shows a dot and a reset.
+- VS code marks every override with a colored bar.
+- Users experiment when undue is one click away.
+- Destructive actions live in quarantine.
+- Red border, bottom of the page.
+- Deleting means typing the name first.
+- The button stays dead until the name matches.
+- Settings is a system. Follow for more UI engineering.
+- You click buy. Six things happened before the spinner stops.
+- One, your browser validates the form, no network yet.
+- Instant feedback is a front end job.
+- Two, the request leaves.
+- One, Jason Payload, headers, and a token that proves who you are.
+- Three, the back end validates everything again.
+- Client input is never trusted.
+- Anyone can forge a request.
+- Four, business logic runs.
+- Stock check, price check, payment charge.
+- Five, the database writes your order.
+- One transaction wraps every row.
+- All of them commit or none of them do.
+- That's Adamicity.
+- Six, the response rides back.
+- Status 200 in the order ID the server created.
+- The spinner stops.
+- Your UI repaints with server truth, not a guess.
+- Fast apps cheat.
+- A like, a favorite, a rename.
+- Repaint instantly, reconcile later.
+- But money is not optimistic.
+- Your payment earns the spinner.
+- That's the full round trip.
+- Follow for more under the UI breakdowns.
+- Save this for your next feature.
+- This card looks fine, until someone signs up with a real name.
+- Your ellipsis never fires.
+- A flex child refuses to shrink below its own text, so the name shoves the button off the card.
+- Set men with to zero on the child that should shrink.
+- Cutting the end throws away the answer.
+- A file name is its extension, an email is its domain.
+- Trunkate the middle instead and both ends survive.
+- Live numbers make the road twitch.
+- Proportional digits are different widths, so every update nudges the layout.
+- Tabular numbs locks them to one width.
+- Dead still.
+- One long URL can blow out the whole card.
+- Browser's never break inside a word, so the container stretches until your layout gives up.
+- Overflow Wrap Anywhere Gives a Permission to Break.
+- Save this before your next demo.
+- 10 AI built pricing pages, one of them used UX engine.
+- Three screens, three blues, three button styles.
+- Nothing carries between generations, so every screen decides alone,
+- and your product stops looking like one product.
+- Use the design system skill on your project.
+- It writes one file at the root, and every other skill then reads it.
+- Rule zero. It reads your tailwind config, your CSS variables,
+- then your most reuse component, because if you already made those decisions,
+- the system already exists. 11 tokens extracted,
+- none invented, each carrying the one line reason it's there.
+- After that, a new blue gets stopped and replaced by the closest token.
+- Extensions are allowed, but they get written down with their reason,
+- because silent invention is how this started.
+- Coherent still isn't distinctive.
+- The other new skill forces one decision per axis,
+- type, color, space, finish, and it refuses to let you ship a default.
+- UX engine 2.0. 8 skills, two of them new, two sub-agents, four commands for cloud code.
+- $79 instead of $99 until Thursday night. Link in bio.
+- Hover the card, actions appear, tap it, nothing.
+- Touch has no hover, so the browser fakes one.
+- The first tap becomes a hover and the actions freeze there.
+- They stay lit until your user taps somewhere else.
+- Guard it with immediate query, not a device sniff.
+- Hover, hover asks about the pointer,
+- so a tablet with a mouse still gets the full treatment.
+- Pair it with pointer, course when your targets need to grow.
+- Anything you hide behind hover has gone on mobile.
+- Move those actions into the card, a swipe, or a bottom sheet.
+- Hover reveals extras, never the primary action.
+- Tap targets need 44 pixels.
+- Your 20 pixel icon passes design review and misses the thumb.
+- Pad the hit area and keep the icon small.
+- Follow for more UX systems, save this for your next mobile pass.
+- Click the Great button, nothing, nothing tells you why.
+- A disabled button drops out of the tab order.
+- Keyboard users skip past it and screen readers stay quiet.
+- The block exists and nobody announces it.
+- Grey on Grey fails contrast too, so even the label fights you.
+- So you attach a tooltip to explain the block.
+- Pointer events are dead on a disabled element
+- so that tooltip never fires.
+- The reason is unreachable by design.
+- Keep the button live.
+- On-click, validate and light up the two fields blocking submit.
+- Focus jumps to the first one.
+- Same protection and the path forward is now visible.
+- Disabled and loading are two different states.
+- During a request, the button holds focus, shows a spinner, and reports busy.
+- Graying it out throws the user's place away.
+- Follow for more UX systems.
+- Tick the header box, all 247 rows come with it.
+- Your header check box has three states, not two.
+- Checked, empty and partial. Drop the partial state and users lose track of what they picked.
+- Clicking that partial box selects everything, never clears it.
+- Select all grab the six rows on screen. There are 247 in the table. Say the number out loud,
+- select all 247 matching. A filter moves that number so the label reads it live.
+- Shift click, picks a range, and every desktop user expects it.
+- Then they change page and the selection dies.
+- Selection lives in your app state, not in the visible rows.
+- Deleting 247 rows needs no confirm modal. Echo the count inside the button, run it, then offer
+- undo for 10 seconds. Reversible beats careful. Follow for more UX systems, save this for your next data table.
+- Pull down, let go too soon, nothing loads. Refresh fires past a threshold, never before it.
+- Release above the line and the list snaps back. No reload.
+- Drag further and the pull should resist. Like the content carries real weight.
+- A 1-1 drag feels cheap. Weight sells it. At the threshold, your stretch indicator hands off to a spinner.
+- The gesture becomes the loader itself. One short haptic tick at the threshold arms the thumb
+- before the finger even lifts off the glass. The hand knows it caught. Feedback beats the release.
+- Pull past the threshold and the rubber band overshoots then settles back into place. A hard stop feels
+- broken. Don't lock the scroll while the reload runs. Keep the list alive underneath. Frozen content feels
+- dead. Go to [source].com for more. Link in bio.
+- This layout looks fine, until you drag the divider off the screen.
+- The visible divider is one pixel. The grab target has to be 12.
+- Miss it and the resize feels stuck. Clamp every drag between a min and a max width,
+- so a panel can never collapse into something you cannot reopen. Limits are the feature.
+- Near the edge, snap it fully closed instead of leaving a sliver. Halfway states red-like bugs.
+- Commit to open or shut. While dragging, drop in invisible overlay over the whole page.
+- Otherwise an iframe or a text selection eats the mouse, and the panel freezes mid-drag.
+- Set the resize cursor on the whole body, not the handle alone.
+- The arrow shouldn't flicker when you drift a pixel off. Keep it locked.
+- Remember the width across reloads, or you throw away the exact layout the user set by hand.
+- Go to [source].com for more. Link in bio.
+- You hit back and lost the exact post you scrolled down to.
+- Your single page app resets scroll to zero on every route change.
+- The browser used to remember for you.
+- Your router forgot how.
+- Save the scroll position for each history entry, then put it back when the user returns.
+- Instead of dumping them at the very top.
+- Position is state 2.
+- A sticky header hides the row you land on.
+- Offset the restore by its height.
+- Otherwise, you land close but wrong.
+- Jump links need scroll margin top or every heading tucks up under the bar.
+- The anchor lands and the title is invisible.
+- Infinite scroll pushes the footer one step further, forever.
+- Your links, your contact, your terms all live down there.
+- Nobody ever reaches them.
+- Go to [source].com for more.
+- One click, one check mark. You pasted absolutely nothing.
+- The copy icon should flip to a check the instant the copy fires.
+- No spinner, no delay. Hold the check for about two seconds, then let it fade back to the copy icon.
+- Leave it stuck forever, and the next copy gives no signal at all.
+- Copy the raw value, not the formatted span with its line breaks and hidden zero width characters.
+- Paste that into a terminal. Watch it break.
+- Screen readers hear nothing when an icon quietly changes.
+- Announce copied out loud through a live region because silent success is still a failure for someone.
+- On an insecure origin, the clipboard call fails without a word.
+- Fall back to a copy command. A silent button lies.
+- The moment it's tapped, the button disables itself instantly.
+- A slow network shouldn't let you buy a second time.
+- One intent, one request.
+- Swap the label for a spinner inside the same button,
+- with the width locked, so nothing around it jumps.
+- Layout shift reads as broken.
+- Disabling the UI is not enough on its own.
+- Guard the handler directly in your own code.
+- Hand the server a real idempetency key.
+- On success, morph the spinner into a check
+- for a full beat before you move the user along.
+- On error, snap back and say why, right there on the button.
+- Re-enable only after the real request resolves.
+- Not on a timer.
+- Not on a guess.
+- Lincoln Bio.
+- Pro numbers line up, amateur numbers dance.
+- Default fonts give every digit its own width.
+- A one is thin, the zero is wide, columns wobble.
+- Tabular figures lock every digit to the same width.
+- Turn them on and the decimal snap into a straight column.
+- Right-align numbers, left-align text.
+- The eye compares magnitude by the last digit, not the first.
+- A thousand becomes 1K, a million becomes 1M, full precision waits on hover.
+- 1432 means nothing to a human.
+- Two hours ago means everything, relative for recent, absolute for old.
+- Keep the currency symbol out of the number column.
+- Align the decimals, not the dollar signs.
+- More UI systems at designmotionchq.com.
+- Link in bio, save this for your next dashboard.
+- The photo fails, the avatar shouldn't.
+- Image first, initials when it fails.
+- A generic icon is the last resort, never a broken square.
+- Generate the background color from the name itself.
+- Same person, same color on every screen, forever, no random palette.
+- Two initials by default, first name, last name.
+- Drop to a single letter only at tiny sizes.
+- JD reads as a person, alone Jay reads as a bug.
+- Overlapped them to show a group, cap the row and spill the rest into a plus three.
+- A ring around the avatar shows who's online.
+- Put the status on the ring, never a second batch.
+- Pick three sizes and stop.
+- 24 and less, 32 and headers, 40 and profiles.
+- More UI systems at designmotionheachq.com.
+- Link and bio, save this for your next component.
+- That red dot is a system. One unread shows a single dot, 200 shows 99 plus, the cap keeps the shape
+- stable. The badge pins to the top corner, one digit or three the icon never moves under it.
+- Red means act now, green means online, accounting badge and a status dot are not the same object.
+- A dot says something changed, a number says how much, showing both is noise.
+- It clears the second you open the view, a badge that lingers after you look to trains people to ignore
+- every badge. When the count climbs it ticks up, it never resets to zero on screen. That flash reads
+- as a bug. Badge only what needs a decision, badge everything and the color stops meaning anything.
+- More UI systems at designmotioneat.com, link in bio, save this for your next build.
+- Black background, white text, that's not dark mode, that's a terminal.
+- Pure black saves OLED battery, it also kills depth.
+- Nothing sits lower than black so every surface fights for one plane.
+- Start near black.
+- Now your layers have room.
+- Shadows die on dark.
+- Black on black is invisible so your card floats nowhere.
+- Raise it with lightness.
+- The higher the surface, the lighter it gets.
+- Pure white text vibrates.
+- Full contrast on a dark surface burns after one paragraph.
+- Drop it to 87%.
+- Secondary at 60.
+- Disabled at 38.
+- Three tiers, one variable.
+- Your brand blue bleeds.
+- Saturated color on a dark surface glows past its edges and outshines your content.
+- Lighten it.
+- De-saturated.
+- Same hue.
+- Less weight.
+- Edges need a hairline.
+- One pixel of white at 8% alpha reads on any surface.
+- Use alpha, not a fixed gray.
+- The line adapts as the surface lightens.
+- Photos glare on dark.
+- A bright image on a dim page pulls every eye.
+- Dimit to 90% brightness.
+- Illustrations get a dark variant, not a filter.
+- Save this before your next dark mode.
+- Every corner rounded still looks off.
+- Corners are a system.
+- Same radius inside and out.
+- The inner corner bulges.
+- Inner equals outer minus padding.
+- 12 outside, eight of padding, four inside.
+- Now the corners are concentric.
+- Eight pixels on everything.
+- A chip in a modal, don't share a corner.
+- Radius follows size small, four, medium, eight.
+- Large, 16, one scale, every element on it.
+- Full radius isn't a number.
+- It's a shape.
+- A pill fits one line.
+- Chips, avatars, toggles.
+- On a card, the corners swallow the content.
+- Multi-line gets a real number.
+- A sheet dock to the bottom.
+- The top corner's round.
+- The bottom ones hit zero.
+- A corner means space beyond it.
+- Touching an edge?
+- No corner.
+- A selection ring drawn as its own box.
+- Two pixels out.
+- Inherit the radius in the corner's pinch.
+- Flip the formula.
+- Outer equals inner plus the gap.
+- 8 in, 10 out.
+- Edge to edge image in a rounded card.
+- It's square corners poke through.
+- Let the card clip it.
+- Inset image?
+- Subtract the padding, same rule.
+- Save this before your next card.
+- Your table is a spreadsheet in disguise. Six decisions fixed that.
+- Amounts centered. Digits never line up so the eye can't compare.
+- Numbers write, tabular figures on. Text left. A column of amounts now reads like a receipt.
+- Zebra Stripes fight the content. Every other row screams for nothing.
+- One hairline between rows. Hover lights the row you're on. Stripes earn their place on wide rows only.
+- Row height is a decision not a padding. Compact 40. Default 48. Comfortable 56. Three modes one toggle.
+- Dense for ops. Aerie for review. 12 columns the screen shows six.
+- Scroll right and you lose the rows name. Pin the first column. Pin the header on vertical scroll.
+- Context never leaves the screen. An empty cell is a question. Missing zero or loading. Use a dash.
+- Long text wraps and the row explodes. Trunkate tool tip on hover. Numbers never trunkate.
+- An action column on every row is noise. 50 rows 50 pencils. Reveal on hover or focus.
+- Touch gets a cabab. Sort arrows only on the active column. Follow for more UI systems.
+- Save this before your next dashboard.
+- Your table on a phone, don't shrink it, restructure it.
+- Six columns, three fit on one line.
+- Which three?
+- Not the left most.
+- Ranked by use, identity, value, state.
+- The ID leaves first.
+- Nobody reads it on a phone.
+- Horizontal scroll hides half the row.
+- Stack instead.
+- Two lines per row.
+- Name left, amount right.
+- Status and due date underneath.
+- The row reads as one unit, thumb sized.
+- Cards kill comparison.
+- Amounts drift under names.
+- Nothing lines up.
+- One slot for the amount.
+- Top right, every card tabular figures.
+- A list of cards is still a column of numbers.
+- No header row on a card.
+- So label the ambiguous.
+- March 4th alone means nothing.
+- Do March 4th does.
+- A dollar amount needs no label.
+- Sorting moves to a control.
+- Hidden isn't deleted.
+- Tap the row.
+- Invoice ID, notes action slide in.
+- Two fields, expanded in place.
+- A full record, bottom sheet.
+- Never a new page for a glance.
+- The break point belongs to the table, not the screen.
+- Six columns need 700 pixels.
+- Below that, cards.
+- One container query.
+- Same table in a desktop side panel.
+- Cards too.
+- Six moves done.
+- Or type slash, re-style.
+- UX engine, the Claude code plugin that
+- kills the AI look.
+- Lincoln bio.
+- Your dashboard looks AI-made, five tails, five fixes.
+- Tell one, the gradient, purple to blue on the header, the button, the chart fill.
+- A generated UI paints gradients where it has nothing to say.
+- One flat accent, now color means something.
+- Tell two, icons and pastel tiles.
+- Blue and green purple orange, one per card.
+- Four colors for four numbers is decoration, not information.
+- Drop the tiles. The number is the hero.
+- Tell three, four identical cards, same size, same weight, same green badge.
+- A dashboard with no hierarchy is a spreadsheet with padding.
+- One primary metric, big, three secondary small, your islands once.
+- Tell four, 16 pixel corners and a drop shadow on everything.
+- Cards, inputs, badges, the chart.
+- When every card floats, nothing does.
+- Hairline borders, tighter radius on smaller parts.
+- Shadow only on what opens above the page.
+- Tell five, welcome back Jordan, waving hand.
+- Plus 12.5% from last month.
+- Placeholder copy and numbers with no shape.
+- Name the period, tabular digits, a spark line instead of a badge.
+- Five tails gone, or type slash, re-style.
+- UX engine, the clog code plug in that kills the AI look, Lincoln bio.
+- One line of CSS, the whole card reacts to its own checkbox.
+- The parent selector.
+- Plan has checked.
+- For 20 years, CSS only looked down and forward.
+- Now it looks up.
+- Every browser since 2023.
+- Field has user invalid.
+- The border, the label, the icon, all turn it once.
+- No change handler, no error state and react.
+- The browser already knows the email is wrong.
+- Form has user invalid.
+- The pay button grays out with it.
+- App has a side.
+- Render a sidebar.
+- The grid grows a column.
+- Remove it.
+- The grid collapses.
+- Layout follows the DOM.
+- Not a bullion prop.
+- Grid has Nath Child 5.
+- Work hard, sit wide.
+- A fifth arrives.
+- All of them tighten.
+- A quantity query in CSS.
+- No counting in JavaScript.
+- Body has dialogue open.
+- Scroll locks.
+- The page behind dims.
+- The whole document reacts to one open modal.
+- The dialogue itself does nothing.
+- Close it.
+- Everything comes back.
+- No cleanup effect.
+- Five selectors.
+- Zero JavaScript.
+- For the rest of your UI, type slash, restile.
+- UX engine, the claw code plug in that kills the AI look.
+- Why does linear feel expensive?
+- 5 decisions. None needed designer?
+- Decision 1. 13 pixel text.
+- 32 pixel rows. Letterspacing pulled in 1%.
+- Twice the issues on one screen. No scroll.
+- Density reads as competence. Decision 2. No shadows.
+- A 1 pixel border at 8% white. Depth comes from three background values.
+- Not blur. Hover changes the surface value.
+- Not the elevation. Flat surfaces look engineered.
+- Shadows look decorated. Decision 3.
+- One color. Indigo on the selected row in the primary button.
+- No where else. Status is an icon. Not a colored pill.
+- Everything else sits in gray. Decision 4.
+- Every action shows its shortcut. C creates, command case searches.
+- Hover feedback in 80 milliseconds. Transitions under 150.
+- No bounce. No overshoot. The UI answers before you finish the gesture.
+- Decision 5. A 4 pixel grid. 16 pixel icons centered on the text.
+- Labels left. Numbers right. Nothing centered.
+- Alignment is invisible when right. Loud when wrong.
+- 5 decisions one afternoon. Or type slash restyle.
+- UX engine. The clawed code plug in that makes your app look this deliberate.
+- Your landing page looks AI-made, 5-tells, 5 fixes,
+- tell one, supercharge your workflow in gradient text.
+- A generated hero sells adjectives because it has no product to name.
+- Plane text. Say what it does, say for whom. Close the month in one afternoon.
+- Tell two, the purple blob, a gradient smear behind everything, because the page needs energy from
+- somewhere. Neutral background, the only color goes on the product in one button.
+- Tell three, get started, learn more, same size side by side.
+- Two equal buttons split the click. One primary, the second becomes a text link with an arrow.
+- Tell four, trusted by 10,000 plus users, five gray logos. A number nobody can check,
+- logos nobody recognizes. One quote, a name, a role, a result with a unit.
+- Tell five, three feature cards icon in a circle, one line each. Fast, secure, easy.
+- Every generated page has this row. Replace it with the product. One screenshot, three annotations
+- pointing at real UI. Five, tells gone, or type slash re-style. You X engine, the clawed code plug-in
+- that kills the AI look. Link in bio.
+- Chat UI is a system, six decisions, same thread, half the noise, same sender, under two minutes,
+- one group, one avatar, four pixel gap inside 16 between groups, the reader scans people not lines.
+- No time on every bubble, a date of item when the date changes, the exact time only on hover,
+- precision on demand, never in the way. Hit enter, the bubble is there, sent state fades in after,
+- failed shows a red retry, inline on the message, never a spinner between you and your own words.
+- New message while you read? The list does not jump, a pill counts them, tap it, you slide to the
+- bottom, anchoring only when you are already there. The typing indicator lives in the flow,
+- where the next message lands, three dots avatar attached, it leaves without moving anything else.
+- The composer grows to five lines then scrolls, enter sends, shift enter breaks,
+- attachments preview above the text, never inside. Six decisions, one thread that reads.
+- Now make clogged code think like a senior UX designer. UX engine designs the screen before
+- coding, audits what is broken, reviews the diff, and kills the AI look. Link in bio.
+- A week 40 events, 0 overlap, 6 layout rules.
+- 7 columns, 24 rows, 1 hour each.
+- Our labels sit on the line, not in the cell.
+- A red line marks now.
+- The view opens, scrolled to it, not to midnight.
+- Color per calendar.
+- A 3 pixel stripe on the left.
+- The fill at 10%.
+- The title stays readable on every color.
+- Full fills turn a busy week into a rainbow.
+- Two events, same hour.
+- Side by side, half with each.
+- Three, a third.
+- Never stacked, never hidden behind a plus one.
+- Height is duration.
+- One hour, 60 pixels.
+- 15 minutes still gets a title.
+- On a single line clipped.
+- Under that, a bar you can hover.
+- Drag on empty space and event draws.
+- Snap to 15 minutes.
+- Move by the body, resize by the bottom edge only.
+- The time label updates while you drag, not after.
+- All day events live in a pinned row above the grid.
+- They never heat the morning.
+- Scroll the hours, the row stays.
+- Six rules, one week that reads at a glance.
+- Now make clogged code think like a senior UX designer.
+- UX engine designs the screen before coding.
+- Audits what is broken, reviews the diff,
+- and kills the AI look.
+- Link in bio.
+- Typography is a system, same font, seven decisions between product and form.
+- Five sizes max, one ratio, 1.25, never-hand-picked pixels, 11 sizes, collapse to five.
+- Three text colors do more than 10 sizes, primary, secondary, muted. Color ranks inside a line,
+- size ranks between blocks, two weights do all the work, 400 and 600. When everything is bold,
+- nothing is. Regular for reading, semi-bold for scanning. Line height moves opposite to size.
+- 1.1 on headings, 1.5 on body, the same value everywhere is the AI-made tell.
+- Letter spacing tightens above 24 pixels, minus 2%, small upper case labels open up instead, plus 5%.
+- Body text stays between 45 and 75 characters per line. A paragraph stretched across 1,400 pixels is
+- unreadable. Cap the measure, not the container. Numbers and tables, prices and timers use tabular figures.
+- One CSS property, tabular numbs. Otherwise the column wobbles on every update.
+- Seven decisions, one font that reads like a product. Now make clogged code think like a senior UX
+- designer. UX engine designs the screen before coding, audits what is broken, reviews the diff,
+- and kills the AI look. Link in bio.
+- Three identical tiers of badge on each, 12 checkmarks, AI-made, five tails.
+- Tell one, only one tier gets the highlight.
+- Three equal cards is no recommendation.
+- The middle one lifts, the other's step back.
+- The top tier exists to make it feel fair.
+- Tell two, most popular on one tier.
+- A badge on every card is a badge on none.
+- The rest get nothing, not a smaller badge.
+- Silence is what makes the label work.
+- Tell three, list what changes between tiers.
+- Not 12 checkmarks that repeat.
+- Everything in starter plus and three lines.
+- 12 identical checks are a wall, not a comparison.
+- Tell four, one primary button on the page.
+- Gradient buttons on all three is the AI signature,
+- filled on the pick, outlined on the rest.
+- The eye lands on one click.
+- Tell five, annual toggle with the saving written in money.
+- 98 dollars off beats 17 percent off.
+- Nobody computes percent at checkout.
+- The monthly price stays struck through.
+- Five tells fixed, one tier that sells.
+- Now make Claude code think like a senior UX designer.
+- UX engine designs a screen before coding.
+- Cards are a system, border, shadow, or flat.
+- The background decides.
+- A card is one entity, one title, one subject, one place to go.
+- Cards for everything is the AI made tell.
+- A form section is not a card.
+- Border on white, shadow on tinted, flat inside a panel.
+- The background picks the treatment.
+- On white, a shadow barely reads.
+- On gray, a border is noise.
+- A clickable card is clickable everywhere.
+- One action, the whole surface.
+- Two buttons inside means it is not a card, it is a panel.
+- Hover lifts the whole thing.
+- Never nest cards.
+- A card inside a card is a box inside a box.
+- Flat in the inner one.
+- Dividers do the grouping.
+- Media inside cards keeps one aspect ratio across the grid.
+- 16 by 9 on every card.
+- Croped, never stretched.
+- One tall image in the row breaks.
+- Dark mode kills shadows.
+- Borders come back.
+- One step lighter than the surface.
+- Elevation becomes surface tint.
+- Six decisions.
+- One card that knows its background.
+- Success is a system.
+- Three done screens, only one keeps the user.
+- Say what happened.
+- Success tells you nothing.
+- Invoice sent to Northwind Labs, due October 12th.
+- Specifics are the proof it worked.
+- A vague success feels like a maybe.
+- Every success screen offers the next action.
+- Send an invoice, view it, or send another.
+- A check mark with no button is a dead end.
+- The user closes the tab right there.
+- Dismissal follows stakes.
+- A save setting gets a toast that leaves in four seconds.
+- A payment gets a page that stays with a receipt and an email.
+- Nobody screenshots a toast.
+- Success is not the end.
+- Leave one open loop, track the payment, share the report,
+- invite the team.
+- A finished task with a thread to pull brings people back.
+- Celebration scales with rarity.
+- Confetti on every save trains people to ignore it.
+- Save it for the first invoice paid.
+- Rare joy lands, constant joy is noise.
+- Five decisions, one success state that keeps the user moving.
+- Now make clawed code think like a senior UX designer.
+- UX engine designs the screen before coding,
+- audits what is broken, reviews the diff,
+- U.S. Clawed for a dashboard, you got everyone's dashboard.
+- UX Engine plugs a design brain into Clawed Code.
+- Eight skills running under everything it builds.
+- Four commands put it to work.
+- Slash UX design plans the screen before any code exists.
+- Slash UX saw that finds what's broken.
+- Worst first.
+- Slash UX review catches it in your diff before it ships.
+- Slash Re-style gives it a character and writes it down.
+- Same prompts.
+- Within without it.
+- UX Engine design taste for Clawed Code.
+- Get it at [source].com.
+- Canban is a system, one drag, five decisions behind it.
+- Decision one.
+- The drag preview lifts, a shadow, and a three-degree tilt.
+- Trello tilts its cards the same way.
+- The tilt says the card is in your hand.
+- Decision two.
+- The drop placeholder is the exact size of the card.
+- The column opens once, then nothing else moves.
+- A thin line makes every card below jump when it lands.
+- Decision three.
+- Whip limits live on the column header in progress for a four.
+- Hit the limit and the header turns amber.
+- The board says stop before the manager does.
+- Decision four.
+- Columns collapse to a vertical label with account.
+- Done 42.
+- Horizontal scroll is the failure mode.
+- If you scroll sideways, you'll loss the board.
+- Decision five.
+- Swim lanes before a second board.
+- Split rows by team or priority.
+- Same columns, same flow.
+- Two boards means two truths.
+- Five decisions.
+- One board the whole team can trust.
+- Audits what is broken, reviews the diff, and kills the AI look.
+- A card becomes a page, one line of CSS, no animation library.
+- Give the card image in the page header the same view transition name.
+- The browser snapshots both states and morphs one into the other,
+- size, position, corners all interpolated.
+- In a single page app, one start view position call wraps the DOM update.
+- Reorder a list? Give every item its own unique?
+- Sort, filter, delete.
+- Each row slides to its new spot for free.
+- Two items with the same name, and the whole transition is skipped.
+- Theme toggle. The whole page is one snapshot called root.
+- Animate a clip path circle on view transition, new of root.
+- Dark mode spreads out from the button you clicked.
+- A modal that grows from its button.
+- The button holds the name. On open the name moves to the dialog.
+- It expands out of the place you tapped, instead of fading in from nowhere.
+- It works across real page loads too.
+- One at rule, navigation auto on both pages.
+- Multi-page site, no framework, same morph.
+- Chrome and Safari ship it today.
+- Without support, you get an instant swap.
+- Nothing breaks.
+- Four morphs, one CSS property.
+- Now make clog code think like a senior UX designer.
+- One action, Madal, bottom sheet side drawer, only one fits.
+- A sheet keeps the page visible.
+- A modal hides it behind a scrim.
+- Need the order while you edit the address?
+- Sheet.
+- Need a full stop?
+- Like deleting the account?
+- Modal.
+- That is the whole decision.
+- A sheet never sits at a random height.
+- Three snap points.
+- Peak, half, full.
+- Peak shows a summary.
+- Half gives you the form.
+- Full takes over for long content.
+- Let go between two.
+- It springs to the nearest.
+- Drag to dismiss read speed.
+- Not distance.
+- Quick flick closes it from anywhere.
+- A slow drag needs to cross the half way line.
+- Distance alone makes the sheet feel stuck.
+- On desktop, the sheet turns into a side drawer.
+- Minimum 320 pixels or the form breaks.
+- Maximum 40% of the screen.
+- Or it becomes a page.
+- The list stays readable next to it.
+- Never stack two sheets.
+- Tapping a saved address inside a sheet.
+- Replace the content at a back arrow.
+- One sheet, one swipe to leave.
+- Five rules.
+- One container that keeps the page in view.
+- Audits what is broken.
+- Reviews the diff.
+- And kills the AI look.
+- One setting, checkbox switch, radio, only one matches what it does.
+- A switch acts the moment you flip it.
+- No save button behind it ever.
+- A checkbox waits.
+- It means nothing until the user presses save.
+- Mix them in one form, and nobody knows which settings are live.
+- Radio buttons pick one option out of a few.
+- Up to five, all visible.
+- No click to reveal them.
+- Pass five, the list pushes the rest of the settings off screen.
+- That is when it becomes a drop down.
+- Two to four exclusive options that must stay in view.
+- Segmented control. Daily, weekly, monthly, side by side.
+- One tap switches the view, and every option stays one tap away.
+- A parent checkbox has three states, not two.
+- All children on, checked. None on, empty.
+- A mix, a dash. Click the dash, and every child turns on.
+- Most apps skip it and show the parent is empty.
+- The label is part of the control.
+- Tap the text in the box toggles.
+- The whole row is the target, at least 44 pixels tall.
+- A 16 pixel box alone gets missed by every thumb.
+- Five controls, one question.
+- Does it act now or unsaved?
+- Why does Stripe Checkout feel safe?
+- Nora buys a desk lamp and the order summary stays beside the form.
+- The total on the button matches it, so nothing changes at the end.
+- She types one digit, and the visa logo appears inside the field.
+- The form recognizes her card before it ever says something is wrong.
+- Halfway through the number, nothing turns red,
+- because the form waits until she leaves the field.
+- Only then does it flag the missing digits.
+- Apple Pay and Google Pay sit above every card field.
+- The fastest way to pay is the default so she could skip typing entirely.
+- The form runs in one column, so her eyes move straight down.
+- Every label sits above its field, so it stays visible while she types.
+- If you build with clogged code,
+- UX Engine makes it think about screens like this before it writes the code.
+- Hold to record. Slide to cancel. When Maya presses the mic, a timer starts and the button swells past her thumb.
+- She knows it hears her before she speaks. She changes her mind and slides left.
+- Past a fixed line, the hint turns into a trash can, so letting go deletes the message instead of sending it.
+- For a long message, she slides up to lock, which frees her thumb while recording continues.
+- A stop button replaces the gesture, so nothing ends by accident.
+- The waveform moves with her voice. When it goes flat, she knows the mic is muted before she wakes up.
+- Leo's bubble shows the length and the waveform, so he drags to the part he needs.
+- He plays it faster, and the bars fill in as the voice moves along.
+- Want clog code to design screens like this on its own?
+- UX engine teaches it the rules. Link in bio.
+- Why does Raycast feel instant? Five decisions.
+- You type Clip, and the results from last time are already on-screen.
+- Fresh ones replace them row by row, while a thin line under the search bar shows the work.
+- The bottom bar always names the main action and the key that runs it.
+- You read Enter and Command-K there every time, so the shortcut stick without a tutorial.
+- Command-K opens a second palette on the selected row, with copy, paste, and pin.
+- Each action lists its own shortcut, so next time you skip the panel entirely.
+- The window blurs the desktop behind it instead of darkening it.
+- You still see which app sits behind, but the list on top stays easy to read.
+- If you build with Clawed Code, UX Engine makes it think about screens like this before it writes the
+- code. Link in bio.
+- Why does this AI input feel so premium?
+- Let's take it apart.
+- It starts out quiet.
+- Click in and you get a soft focus ring.
+- The border doesn't jump.
+- Type a single letter in the Send button wakes up.
+- As you write, the field grows upward
+- and the toolbar stays right where it is.
+- Drop a file in and it uploads right there.
+- No modal.
+- Hit Send and the button turns into Stop while it answers.
+- Four layers in every single state is designed.
+- Pumium lives in the States.
+- 4 levels deep. Where are you?
+- Each level shifts right by one step,
+- and a thin guideline drops from every open folder.
+- 4 levels down, you follow the line instead of counting gaps.
+- When a folder opens,
+- its chevron turns a quarter circle to point down.
+- The icon never swaps, so the eye stays put.
+- The arrow keys drive the whole tree,
+- so you never reach for the mouse.
+- Right opens a folder, left closes it.
+- Up and down, move between rows.
+- A large folder fetches its children only when you open it.
+- Skeleton rows hold their place underneath,
+- while the rest of the tree stays usable.
+- You drag a file onto a closed folder and wait.
+- After a short pause, it springs open,
+- so the file drops deeper without letting go.
+- UX Engine teaches it the rules.
+- This chart lies. Here is how. The sign up bars start at 90, so a small gain looks three times bigger.
+- Bars compare length, so the axis goes to zero and the gap shrinks. Five plans get five bright colors,
+- so nothing stands out. You make the pro-plan teal and the rest gray, so the eye lands there.
+- With a legend box, every line costs a trip down and back, so each name moves to the end of its line.
+- Twelve customers on one chart become spaghetti nobody can follow. Once a chart passes five series,
+- you switch to a sortable table. Sign up Spike on Tuesday and the team starts guessing why.
+- A short note on the peak says launch day, so nobody has to ask. If you build with Claude code,
+- UX engine makes it think about screens like this before it writes the code. Lincoln Bio.
+- Your dashboard breaks on a phone.
+- Five spots.
+- Your table keeps every column on a phone,
+- so status and deadline hide behind a swipe.
+- Under 640 pixels, each row becomes a card.
+- In a narrow card, a big figure wraps,
+- so its plus sign lands alone.
+- Keep a mouse on one line and shrink big figures on phones.
+- When input text is under 16 pixels,
+- Safari zooms the page as you tap.
+- Use 16 on phones with the right keyboard per field.
+- A thumb misses small buttons,
+- so touch screens get 44 pixel targets.
+- A mouse keeps the dense layout
+- because the rule only applies to touch.
+- A fixed bottom bar slides under the home indicator
+- so it covers your last row.
+- Pat it with the safe area and leave room under the content.
+- UX Engine teaches at the rules.
+- Allow notifications? On first launch? No. On first launch, you have no reason to allow anything yet.
+- Ask right after you set your first reminder when the feature needs it. Show your own card first,
+- because a no there costs nothing. On Apple phones, a no on the system dialog means the app can never
+- ask again. The card states what you get, like a reminder at 8 every evening. A vague line about
+- notifications gives you no reason to tap allow, so you dismiss it. If you refused, the reminder toggle
+- stays visible but disabled. A link next to it opens settings, so the feature is never a dead end.
+- The camera prompt waits until you tap scan. Each request comes alone, right after you ask for the
+- feature. One clog code to design screens like this on its own? UX engine teaches it the rules. Link in
+- bio.
+- Skip, skip, skip. Nobody read it.
+- On first run, your budget app asks one question then opens.
+- If it also asks your role, you quit before you see a budget.
+- The home screen opens on a checklist of three tasks and one is already ticked.
+- Because you've already started, you tap the next task instead of closing the app.
+- Your empty home shows one button instead of a blank list.
+- You tap it and your first budget fills the space.
+- One coach mark appears near your thumb on the button you need next.
+- Pass three tooltips, people stop reading and tap through until it ends.
+- Skip stays in the same corner on every step, so you can leave whenever you want.
+- When you come back, the checklist still remembers where you stopped.
+- If you build with clog code,
+- Why does Airbnb search feel effortless?
+- When you tap the search pill, a full-screen sheet covers the page.
+- You get one task and nothing else competes for your thumb.
+- Where, when, and who come one step at a time so you never face a long form?
+- Each finished step folds into one line you can tap again.
+- The result count sits on the button and updates as you change a filter.
+- You see what's left before you commit.
+- Map and list, sit behind one floating pill near the bottom.
+- Your thumb stays low so it never travels to the top.
+- Before you type anything, the sheet shows recent searches in nearby places.
+- Most trips can start with one tap instead of a keyboard.
+- If you build with clogged code, UX engine makes it think about screens like this before it
+- writes the code.
+- Why does notions blank page never feel empty?
+- When you open a new page, the cursor already sits in the title.
+- You type right away because there is no create button.
+- Icon.
+- Cover and comment stay hidden until you hover the title.
+- So the page opens with nothing between you and your first word.
+- The body shows one gray line that teaches the slash shortcut.
+- Press slash and every block type opens in a menu,
+- so nobody needs a tutorial.
+- That gray is pale enough that you never mistake it for content.
+- It disappears when you type, so the field never looks filled.
+- Under the cursor, a few starting points wait.
+- A table, a board, a template.
+- They vanish once you type the first letter, so the page stays clean.
+- If you build with clawed code, UX Engine makes it think about screens like this
+- before it writes the code.
+- Users open billing for one number.
+- Next charge.
+- The next charge, amount and date, sits at the top of the page.
+- It comes above the plan name because users came to check it.
+- When the saved card expires next month, a warning shows beside it.
+- So you can update it before the charge fails, instead of after an angry email.
+- Invoice rows show the date, the amount, a status pill, and a download icon.
+- The invoice ID moves to the end because users scan by date first.
+- When you switch plans, the pro-rated amount appears above the confirm button.
+- You see what today costs, so the next invoice holds no surprise.
+- Cancel sits at the bottom as a plain text link.
+- It stays easy to find, but it never looks like a red alarm.
+- Swap one font, the whole dashboard changes.
+- Enter is the safe to fall with every weight and tabular figures,
+- but so many products use it that your dashboard reads as generic.
+- Geist made by Versel is tighter and more technical.
+- It pairs with Geist mono, so your IDs and code match the screen.
+- IBMplexSons has more character in its letters.
+- It holds up in dense enterprise tables because each letter stays distinct at small sizes.
+- ManRope is rounder and friendlier, which suits consumer products.
+- The same numbers feel softer, so they fit a budgeting or fitness app.
+- Satoshi is geometric and gives a premium landing page feel.
+- It is free for commercial use on font share, but you cannot share the files.
+- Before you pick one, check the numbers in your table.
+- If the digits are not tabular, the columns wobble when a value changes.
+- Which one do you use? Comment below.
+- Why does Versailles dashboard feel expensive?
+- Status is a small dot in one word, like ready or building.
+- Color never fills a card, so 20 projects still look calm.
+- Each card tells you what ship lasts.
+- The commit message, the branch, and when.
+- You see what changed without opening anything instead of a vanity chart.
+- The screen has one solid button, add new,
+- and every other control stays ghost.
+- So your eye finds the next action without hunting.
+- Mono space appears only on strings you copy,
+- like a domain or a commit hash.
+- The rest stays sands, so each card reads like a sentence.
+- Visit.
+- Logs and settings stay in one menu until you reach for a card.
+- So 20 cards never turn into a wall of icons.
+- If you build with claw code,
+- UX engine makes it think about screens like this
+- Your app looks AI-made. Blame the font. Most generated apps ship the same default font stack.
+- So your screen looks like a starter template. People recognize that template before they read a single
+- booking. Pick a font from your products world because a repair shop should not sound like a bank.
+- For bike repair bookings, you want a sturdy, warm face, like a workshop sign. Then load it for real.
+- So every visitor's browser downloads the same font. Skip that step in the fallback ships.
+- While your own machine hides it because the font is installed, keep one family with two ways,
+- and build the hierarchy from size and weight. Then the shop name, the next repair, and the time slot
+- each get their own step on the scale. If you build with clawed code, UX engine makes it think about
+- screens like this before it writes the code. Link in bio.
+- Stop using spinners. Show the shape instead. Same loading time, but a completely different feeling.
+- A spinner only says, wait, and your brain hates waiting with nothing to hold on to.
+- A skeleton says, here's what's coming. Your brain starts predicting, and that's how anxiety turns into anticipation.
+- Three details make it work. First, match the real content.
+- A circle for the avatar, a short bar for the name, long lines for the text.
+- Second, the shimmer moves left to right the way people read. Reverse it and it feels broken.
+- Third, never let the layout jump. When the data lands, every block fills its exact slot.
+- For actions, go further with optimistic UI. Show the like instantly and quietly roll it back if the server fails.
+- Waiting, previewing, anticipating. Save this. Want clog code to build screens like this?
+- UX Engine, link in bio.
+- Your button breaks six rules. Here's the fix. First, the parts. A shadow, a fill, a border,
+- the label, and a focus ring. Rule one, the tap target is at least 44 pixels tall,
+- even if the button looks smaller. Rule two, the label says the action,
+- create workspace, not submit. Rule three, one primary button per screen.
+- Cancel goes ghost, so the eye knows where to land. Rule four, while it loads, keep the width,
+- swap the label for a spinner, and ignore the second click. Rule five, the focus ring stays
+- visible for keyboard users. Never ship outline none. Rule six, a disabled button says why. Name
+- your workspace first. Six rules, one button, save this. One clog code to build screens like this,
+- UX engine, Lincoln bio.
+- Why does Revolute feel safe? Five decisions.
+- Your balance is the largest text on the screen, so you check your money first.
+- Every transaction below it sits in smaller type.
+- Each transaction shows who you paid, how much, and a minus sign.
+- Money coming in gets a plus, so a refund never looks like a payment.
+- Before you send, one screen repeats who gets it, how much, and when it lands.
+- A wrong name gets caught there before the money leaves.
+- After you send, the transfer shows pending, then flips to complete it.
+- You never have to guess whether the money left your account.
+- If you lose your card, the freeze button sits right on the card screen.
+- One tap locks it without digging through settings.
+- If you build with Claude code, UX Engine makes it think about screens like this
+- before it writes the code. Link in bio.
+- Build a design system.
+- Five tokens, one screen.
+- Start from a gray wireframe.
+- Every value on it will come from a token never typed by hand.
+- Token 1, color roles.
+- Name them by job, not hue.
+- Background, surface, text, muted, primary.
+- Token 2, spacing.
+- Every gap is a multiple of four.
+- Four, eight, sixteen, twenty-four.
+- Token 3, type.
+- Pick four sizes and never use one in between.
+- Token 4, radius.
+- Nested corners follow one rule.
+- Outer equals inner plus padding.
+- Token 5, shadows.
+- Two levels.
+- Small for cards.
+- Large for anything that floats.
+- Now pull the screen apart.
+- Every layer is just tokens.
+- Swap the color roles and you get light mode for free.
+- Want Claude code to build screens like this?
+- UX Engine, Lincoln Bio.
+- Your gradient goes gray. Here's the fix.
+- Blue to yellow looks simple.
+- But by default, the browser mixes in RGB,
+- so the middle drops to a muddy gray.
+- Rule 1. Interpolate in OKLCH.
+- One clause in your CSS, same two colors,
+- and the middle stays bright. Rule 2.
+- Add a middle stop. You pick the color in between,
+- instead of letting the math pick it. Rule 3.
+- Far apart needs a route. Opposite hues go gray on a straight path.
+- So use OKLCH and a middle stop.
+- Neighbors blend fine. Rule 4. Add grain.
+- On big dark gradients, a faint noise layer hides the banding.
+- Rule 5. Behind text, keep the stops close in lightness,
+- so every word stays readable. No gray middle, no bands,
+- text you can read. Save this. Want Claude code to build screens like this?
+- UX Engine. Link in bio.
+- Find the crop tool. Found it yet? That pause has a name. Hicks law. The more equal choices you show,
+- the longer people take to pick one. Decision time grows with every doubling of options.
+- 12 icons feel slow before anyone taps. So stop showing every tool. Keep four. Keep the tools people
+- use every day. Three to five of them. Count what they tap, not what you shipped. Give one action the
+- accent. The rest stay quiet so the eye lands on the first try. Put a word under every icon.
+- A label turns a guess into a glance. Move the rare tools behind more. Rotate, flip, and stickers
+- stay one tap away. Never in the way. Group what is left by job. Edit, then adjust. Two short groups
+- read faster than one long row. One exception, experts. Give them shortcuts so they skip the menu entirely.
+- Or let Claude code do it. Type slash UX audit. UX engine. The Claude code plugin that finds every
+- crowded screen. Link in bio.
+- Your gray text passes the eye test.
+- Not the checker.
+- Contrast is a ratio.
+- Text brightness against its background.
+- From 1 to 1, up to 21 to 1.
+- Light gray on white sits near 2 to 1.
+- Find on your monitor,
+- Gone on a phone in the sun.
+- Two numbers fix it.
+- 4.5 and 3.
+- Body text needs 4.5 to 1.
+- Darken the gray until the checker passes.
+- Not until it looks fine.
+- Large text, 24 pixels or 19 bold,
+- can drop to 3 to 1.
+- Icons and input borders need 3 to 1, too,
+- or the search field disappears.
+- Placeholder text is still text.
+- 4.5 to 1.
+- Use solid grays.
+- Not black at 50%.
+- Transparency changes with every background.
+- Text on artwork needs a dark scrim.
+- Check the ratio on the brightest spot.
+- One exception.
+- Disabled buttons and logos are exempt.
+- Or let Claude code do it.
+- Type slash UX audit.
+- UX engine.
+- The Claude code plugin that finds every unreadable gray.
+- Stop using one shadow.
+- Stack two instead.
+- A tight one.
+- One pixel down with two of blur for contact.
+- A wide one.
+- Eight down with 24 of blur for lift.
+- Stop using black at 25%.
+- Tent the shadow with your background hue around 8%
+- and the mud disappears.
+- Light comes from above.
+- Positive Y offset, 0X offset,
+- on every shadow in the app.
+- So nothing looks lit by two suns.
+- Elevation is a scale.
+- Not a guess.
+- Card, drop down, modal.
+- Each gets one shadow token and no component gets a custom value.
+- In dark mode, shadows vanish.
+- Raise elevation with a lighter surface in a one pixel top order instead.
+- Or, let claw code fix yours.
+- Type slash restyle.
+- The claw code plugin that kills muddy shadows and the AI look.
+- The perfect text input. Six rules. Keep the label outside the field. A placeholder disappears the
+- moment you type, so it is not a label. 44 pixels tall, 16 pixel text. Below 16, Safari on iPhone
+- zooms the whole page on focus. On focus, draw a two pixel ring in your accent color with an offset.
+- A border that only changes shade is easy to miss. At rest, the border needs three to one against the
+- background. A field you can't see won't get clicked. Put errors under the field with an icon.
+- The border turns red only after the user leaves the field. Never while typing. Set the right type
+- in autocomplete, like email or one time code. The keyboard and auto-fill do half the work. Or let
+- clog code check yours. Type slash UX audit. UX engine. The clog code plug in that catches cheap
+- inputs before users do. Link in bio.
+- Your third color looks cheap, shrink it.
+- 60% neutral for the background,
+- 30% secondary for cards in sidebar,
+- 10% accent.
+- That 10% is for the one action on the screen.
+- Two colors that match can turn cheap
+- when a third gets the same weight.
+- Shrink the third to 10% or drop it.
+- Count your accent.
+- If the primary color sits on more than three elements per screen,
+- nothing stands out anymore.
+- Tint your grays.
+- Mix about 4% of the accent hue into the neutral,
+- so the screen feels warm or cool on purpose.
+- Then, test it with a blur.
+- Blur the screen and you should see three flat zones.
+- 60, 30, 10.
+- Not confetti.
+- The Claude code plugin that fixes your color split
+- Stop making users wait. Update on tap. Change the screen on tap, then send the request.
+- The like appears in one frame, not after an 800 millisecond round trip.
+- Only do it for actions that almost never fail. Likes, checks, reorders. Never for payments,
+- or deletes you can't undo. Those need a real pending state. Mark new items as pending,
+- 60% opacity until the server confirms. Suttle enough to ignore, clear enough to notice if it sticks.
+- Retry quietly in the background, and Qtaps made offline. A tap should never show a spinner.
+- When the retries run out, roll back. Undo the change with a short shake and a toast that says what failed.
+- Never silently. Or let Claude code build it. Type slash UX design. UX engine. The Claude code plugin
+- that makes every tap feel instant. Lincoln bio.
+- Nobody reads your status badges.
+- Five fixes.
+- Four meanings, four colors.
+- Green for success, amber for warning, red for danger,
+- gray for neutral.
+- Out of fifth, and nobody remembers the code,
+- drop the solid fill.
+- 12% of the hue behind, a lighter shade on the text,
+- so a full table stays calm.
+- Give each status its own icon.
+- Check, clock, cross.
+- One man in 12 can't tell red from green,
+- so the shape carries the meaning.
+- Label the state, not the action.
+- Paid, failed, active.
+- Never pay or retry.
+- A verb on a pill looks like a button and people click it.
+- Keep it small.
+- 20 to 22 pixels tall.
+- 12 pixel text.
+- The badge supports the row.
+- It never shouts louder than the name.
+- Or, let clog code fix yours.
+- Type slash re-style.
+- The clog code plugin that makes every status readable
+- at a glance.
+- Stop picking font sizes.
+- Use one ratio.
+- Pick one ratio and multiply.
+- 16 pixel body times 1.25, 20, 25, 31, 39.
+- Four or five sizes per screen are enough.
+- Two sizes, one pixel apart, don't read as hierarchy.
+- They read as a mistake.
+- Body text starts at 16 pixels on the web.
+- Anything smaller is for labels and captions.
+- Never for paragraphs.
+- Line height shrinks as the size grows.
+- About 1.5 for body text, about 1.2 for headings,
+- or big titles fall apart.
+- Two weights are enough.
+- Regular for text, semi bold for what leads.
+- Size and weight together already carry the hierarchy.
+- Or, let Claude code do it.
+- UX engine, the Claude code plugin
+- that puts your type on one scale.
+- This discount is fake. Last month, same price. The store raised the price a week before the sale,
+- so the cross-out number was never real. In the EU, the old price must be the lowest one from
+- the last 30 days. When you reload the page, the countdown goes back to 10 minutes. The timer never
+- gets to zero because it wants you to buy before you compare, and EU law bans that. The promo code
+- expires tonight. Then the same code comes back tomorrow morning. You rush to paste it before midnight,
+- and the next day you see the same banner again. The badge says only three left, and every visitor sees
+- three, all week. A real stock count drops when people buy, so show it only when it does. At design
+- motion HQ, we make real promos. UX engine drops from $79 to $59 Friday to Monday. Lincoln Bio
+- Your lines are too long. Readers quit. Keep body lines between 45 and 75 characters.
+- About 65 is the sweet spot. The eye jumps back to the next line without getting lost.
+- Set max width to 65 chase units on the text, not the whole page.
+- The layout stays wide, the paragraph stays readable. Longer lines need more line height.
+- At 75 characters, go from 1.4 to 1.6, so the eye finds the next line again.
+- Align body text left. Justified text on the web stretches the spaces and opens rivers of white
+- down the paragraph. On mobile, the screen does the work. Keep 16 pixels of padding on each side,
+- so lines never touch the edge. Or, let Claude code check it. Type slash UX audit. UX engine.
+- The Claude code plugin that catches unreadable text before your users do. Link in bio.
+- Your spacing looks cheap. Snap it to 8. Pick every gap from one scale. 4, 8, 16, 24, 32, 48.
+- No 13, no 15. Space inside a group is smaller than space between groups. 8 pixels between a label
+- and its field. 32 between sections, and the eye sees the groups without a single divider.
+- 3 spacing values per screen are enough. Type, default, section. 8, 16, 32. Every new gap you invent
+- looks like a mistake. Padding follows the type. A 16 pixel label gets 8 to 12 pixels of padding.
+- A 48 pixel title gets 32 pixels of air. Then check it with an 8 pixel grid overlay. Every edge should land
+- on a line. Or let Cloud Code do it. Type slash restyle. UX engine. The Cloud Code plugin that puts
+- every gap on your spacing scale. Link in bio.
+- Your invite died six days ago.
+- Add rescind.
+- Pending invites get their own section,
+- with their age and a rescind button.
+- Mixed into the members table,
+- they look like people who already joined.
+- Put the seat count right next to the invite button.
+- People see eight of ten seats before they hit the limit,
+- instead of after.
+- Each roll in the drop down gets one line on what it can do.
+- Admin and member mean nothing until you say
+- who sees billing and who can delete the workspace.
+- Show last active in relative time.
+- Three months ago on a paid seat tells you
+- someone is paying for a person who left.
+- Remove lives in the row menu.
+- Never as a button on every line.
+- It's confirmed says what happens to that person's projects
+- so nobody loses work by surprise.
+- Give every invite an expiry and seven days is common.
+- The row shows when it expires,
+- so an old link never lets a stranger in months later.
+- One edge case.
+- The last owner can never be demoted.
+- Disable the control and add a tool tip that says why,
+- so they transfer ownership first.
+- Or let quad code do it.
+- Type slash UX design.
+- The quad code plugin that designs complete setting screens
+- like this one.
+- Blue to yellow. Why is the middle gray? Your browser mixes hex colors in RGB.
+- Every color is a point in this cube. A gradient is a straight line between two points.
+- From blue to yellow, that line runs right through the gray center. Half way there,
+- it keeps less than a fifth of its color. Mix in OKLCH instead. The path keeps its color
+- and curves around the gray through teal. Add in OKLCH to your linear gradient.
+- Chrome, Safari, and Firefox all support it. Save this for your next gradient.
+- Your icons look like everyone else's. Swap them. Lucide is the Shad CnD fault,
+- with a 2-pixel stroke in 1,500 icons. That is why your app looks like every other one.
+- Fosfer comes in six weights, from thin to duo-tone. Use regular in the app in duo-tone on the landing
+- page from one single set. Heroicons from the tailwind team gives you outline, solid, and mini.
+- It has around 300 icons, all very clean. Tabler has over 5,000 icons, the widest of the five.
+- Pick it when you need an obscure one, like a forklift. I could wire draws a lighter,
+- more editorial line. It suits calm interfaces like a notes app or a reading tool.
+- Whichever you pick, use one set per product. Match it's stroke to your font weight so icons and
+- labels look drawn by the same hand. One set, one stroke, or type slash re-style.
+- UX Engine, the Claude code plugin that kills the AI look. Comment link and I'll send it to you.
+- Everything heavy sits on the left. The screen tips over. Rudolph Arnhime mapped it in 1954.
+- Visual weight grows with size, darkness, saturation, and distance from the center.
+- Balance the weights, not the number of elements. A small, bright shape balances a grey block three to four
+- times its size. Use your accent as the counterweight. It works like a lever. An element twice as far
+- from the center needs half the weight to balance. Fold the screen in two in your head. Neither half
+- should carry more than about 60% of the dark mass. The eye expects weight at the bottom. Put more
+- mass in the lower half so the layout looks grounded, not top heavy. Or let clog code do it. Type slash
+- UX audit. UX engine, the clog code plugin that finds what tips your layout over. Link in bio.
+- Your table wastes half the screen, fix it.
+- Density changes three things at once.
+- Rohe height, padding, and font size.
+- Shrink only the font in your row, stay tall,
+- with empty air around tiny text.
+- Offer three presets, comfortable, compact, and dense.
+- Gmail ships exactly three because nobody wants to drag a slider
+- to find a readable table.
+- Density belongs to tables and lists.
+- Forms never get it,
+- because a cramped input is harder to tap and harder to read.
+- Save the choice per user and per view.
+- The same person wants a dense invoice table
+- and a comfortable inbox inside one app.
+- Pick the default from the pointer.
+- A touchscreen starts comfortable and a mouse starts compact
+- since a finger needs a taller row.
+- Roes, padding, font, together.
+- Or type slash UX design.
+- The Claude code plugin that builds density into your tables.
+- Comment engine and I'll send you the link.
+- Almost the same size looks like a mistake.
+- The designer Robin Williams put it in 1994.
+- If two things are not the same, make them very different.
+- Under about 10%, a difference looks like an error.
+- Make a heading at least one and a half times its body text.
+- 16 under 24, never 16 under 18.
+- Two grays should be the same,
+- or at least 15 points of lightness apart.
+- Near twins look like a printing fault.
+- Two gaps on one screen are equal,
+- or one is twice the other.
+- 12 next to 14 reads a sloppy.
+- Give each property three or four clearly distinct levels.
+- Small, medium, large, and nothing in between.
+- The Claude code plugin that finds every near miss on your screen.
+- One toggle, major dock public.
+- Split the dialogue in two.
+- People you invited on top, anyone with the link below.
+- Never mix them in one list.
+- Give every person a roll drop down.
+- Viewer, commenter, editor.
+- The owner row stays locked, so nobody removes the last owner.
+- Make copy link the primary button.
+- Most shares are a pasted link, not an email invite.
+- Pending invites get their own state.
+- A dashed avatar, a pending label, and a recent action.
+- Never a fake member row.
+- When link access flips to anyone with the link,
+- the row turns amber and says who can open it.
+- That toggle is a security decision.
+- One, safe dialogue.
+- Or type slash UX audit.
+- The clog code plugin that flags what you missed.
